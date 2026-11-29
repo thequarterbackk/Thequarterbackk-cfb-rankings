@@ -456,6 +456,7 @@
     "week": 13
   },
   "401856757": {
+    "actualHomeMargin": -7,
     "awayTeam": "Auburn",
     "gameId": "401856757",
     "homeSpread": -13.5,
@@ -1115,6 +1116,7 @@
     "week": 12
   },
   "401856873": {
+    "actualHomeMargin": 21,
     "awayTeam": "Arizona State",
     "gameId": "401856873",
     "homeSpread": -9.5,
@@ -1126,6 +1128,7 @@
     "week": 13
   },
   "401856874": {
+    "actualHomeMargin": 3,
     "awayTeam": "Baylor",
     "gameId": "401856874",
     "homeSpread": -3.5,
@@ -1953,6 +1956,7 @@
     "week": 13
   },
   "401858315": {
+    "actualHomeMargin": 24,
     "awayTeam": "Pittsburgh",
     "gameId": "401858315",
     "homeSpread": 9.5,
@@ -1993,7 +1997,8 @@
     "homeSpread": -3.0,
     "homeTeam": "Miami (FL)",
     "kickoff": "2026-12-05T17:00:00.000Z",
-    "observedAt": "2026-11-29T03:47:42.336038+00:00",
+    "modelHomeMargin": -3.214,
+    "observedAt": "2026-11-29T13:31:37.829374+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -2634,6 +2639,7 @@
     "week": 13
   },
   "401858541": {
+    "actualHomeMargin": -6,
     "awayTeam": "Washington",
     "gameId": "401858541",
     "homeSpread": -13.5,
@@ -2957,6 +2963,7 @@
     "week": 13
   },
   "401860927": {
+    "actualHomeMargin": -28,
     "awayTeam": "Oregon State",
     "gameId": "401860927",
     "homeSpread": -1.5,
@@ -2968,6 +2975,7 @@
     "week": 13
   },
   "401860928": {
+    "actualHomeMargin": 6,
     "awayTeam": "Texas State",
     "gameId": "401860928",
     "homeSpread": 7.5,
@@ -3581,10 +3589,10 @@
   "401862844": {
     "awayTeam": "Navy",
     "gameId": "401862844",
-    "homeSpread": 2.5,
+    "homeSpread": -1.5,
     "homeTeam": "Army",
     "kickoff": "2026-12-12T20:00:00.000Z",
-    "observedAt": "2026-11-29T03:47:42.336038+00:00",
+    "observedAt": "2026-11-29T13:31:37.829374+00:00",
     "provider": "DraftKings",
     "week": 15
   },
@@ -3913,6 +3921,7 @@
     "week": 13
   },
   "401864547": {
+    "actualHomeMargin": 3,
     "awayTeam": "Sacramento State",
     "gameId": "401864547",
     "homeSpread": -13.5,
@@ -3924,6 +3933,7 @@
     "week": 13
   },
   "401864548": {
+    "actualHomeMargin": 20,
     "awayTeam": "Nevada",
     "gameId": "401864548",
     "homeSpread": -4.0,
@@ -8542,13 +8552,25 @@
     "provider": "DraftKings",
     "week": 11
   },
+  "401869532": {
+    "awayTeam": "North Texas",
+    "gameId": "401869532",
+    "homeSpread": -7.5,
+    "homeTeam": "UTSA",
+    "kickoff": "2026-12-06T01:00:00.000Z",
+    "modelHomeMargin": 2.99,
+    "observedAt": "2026-11-29T13:31:37.829374+00:00",
+    "provider": "DraftKings",
+    "week": 14
+  },
   "401869533": {
     "awayTeam": "Texas Tech",
     "gameId": "401869533",
     "homeSpread": -2.5,
     "homeTeam": "Utah",
     "kickoff": "2026-12-05T01:00:00.000Z",
-    "observedAt": "2026-11-29T03:47:42.336038+00:00",
+    "modelHomeMargin": 3.158,
+    "observedAt": "2026-11-29T13:31:37.829374+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -8558,17 +8580,19 @@
     "homeSpread": -13.5,
     "homeTeam": "Liberty",
     "kickoff": "2026-12-05T00:00:00.000Z",
-    "observedAt": "2026-11-29T03:47:42.336038+00:00",
+    "modelHomeMargin": 12.76,
+    "observedAt": "2026-11-29T13:31:37.829374+00:00",
     "provider": "DraftKings",
     "week": 14
   },
   "401869542": {
     "awayTeam": "San Diego State",
     "gameId": "401869542",
-    "homeSpread": -14.5,
+    "homeSpread": -16.5,
     "homeTeam": "Boise State",
     "kickoff": "2026-12-05T01:00:00.000Z",
-    "observedAt": "2026-11-29T03:47:42.336038+00:00",
+    "modelHomeMargin": 16.786,
+    "observedAt": "2026-11-29T13:31:37.829374+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9653,6 +9677,7 @@
     "week": 13
   },
   "401934102": {
+    "actualHomeMargin": 16,
     "awayTeam": "Incarnate Word",
     "gameId": "401934102",
     "homeSpread": -7.5,

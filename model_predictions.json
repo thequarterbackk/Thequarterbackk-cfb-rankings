@@ -442,7 +442,8 @@
     "week": 13
   },
   "401856757": {
-    "actualHomeMargin": null,
+    "absoluteError": 23.01,
+    "actualHomeMargin": -7,
     "awayTeam": "Auburn",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Alabama",
@@ -1086,7 +1087,8 @@
     "week": 12
   },
   "401856873": {
-    "actualHomeMargin": null,
+    "absoluteError": 8.11,
+    "actualHomeMargin": 21,
     "awayTeam": "Arizona State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Arizona",
@@ -1097,7 +1099,8 @@
     "week": 13
   },
   "401856874": {
-    "actualHomeMargin": null,
+    "absoluteError": 3.09,
+    "actualHomeMargin": 3,
     "awayTeam": "Baylor",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Houston",
@@ -1908,7 +1911,8 @@
     "week": 13
   },
   "401858315": {
-    "actualHomeMargin": null,
+    "absoluteError": 30.71,
+    "actualHomeMargin": 24,
     "awayTeam": "Pittsburgh",
     "forecastEngine": "v7-baseline",
     "homeTeam": "California",
@@ -1941,6 +1945,17 @@
     "recordedAt": "2026-11-22T08:06:17.707309+00:00",
     "startDate": "2026-11-28T20:00:00.000Z",
     "week": 13
+  },
+  "401858318": {
+    "actualHomeMargin": null,
+    "awayTeam": "Wake Forest",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Miami (FL)",
+    "id": 401858318,
+    "projectedHomeMargin": -3.214,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
   },
   "401858488": {
     "absoluteError": 9.4,
@@ -2566,7 +2581,8 @@
     "week": 13
   },
   "401858541": {
-    "actualHomeMargin": null,
+    "absoluteError": 20.63,
+    "actualHomeMargin": -6,
     "awayTeam": "Washington",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Oregon",
@@ -2883,7 +2899,8 @@
     "week": 13
   },
   "401860927": {
-    "actualHomeMargin": null,
+    "absoluteError": 30.24,
+    "actualHomeMargin": -28,
     "awayTeam": "Oregon State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Fresno State",
@@ -2894,7 +2911,8 @@
     "week": 13
   },
   "401860928": {
-    "actualHomeMargin": null,
+    "absoluteError": 11.27,
+    "actualHomeMargin": 6,
     "awayTeam": "Texas State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Utah State",
@@ -3807,7 +3825,8 @@
     "week": 13
   },
   "401864547": {
-    "actualHomeMargin": null,
+    "absoluteError": 11.59,
+    "actualHomeMargin": 3,
     "awayTeam": "Sacramento State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Hawaii",
@@ -3818,7 +3837,8 @@
     "week": 13
   },
   "401864548": {
-    "actualHomeMargin": null,
+    "absoluteError": 13.74,
+    "actualHomeMargin": 20,
     "awayTeam": "Nevada",
     "forecastEngine": "v7-baseline",
     "homeTeam": "UNLV",
@@ -8351,6 +8371,94 @@
     "startDate": "2026-11-14T17:00:00.000Z",
     "week": 11
   },
+  "401869532": {
+    "actualHomeMargin": null,
+    "awayTeam": "North Texas",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "UTSA",
+    "id": 401869532,
+    "projectedHomeMargin": 2.99,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-06T01:00:00.000Z",
+    "week": 14
+  },
+  "401869533": {
+    "actualHomeMargin": null,
+    "awayTeam": "Texas Tech",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Utah",
+    "id": 401869533,
+    "projectedHomeMargin": 3.158,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T01:00:00.000Z",
+    "week": 14
+  },
+  "401869534": {
+    "actualHomeMargin": null,
+    "awayTeam": "Indiana",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "UCLA",
+    "id": 401869534,
+    "projectedHomeMargin": -4.443,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-06T01:00:00.000Z",
+    "week": 14
+  },
+  "401869535": {
+    "actualHomeMargin": null,
+    "awayTeam": "Jacksonville State",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Liberty",
+    "id": 401869535,
+    "projectedHomeMargin": 12.76,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T00:00:00.000Z",
+    "week": 14
+  },
+  "401869536": {
+    "actualHomeMargin": null,
+    "awayTeam": "Toledo",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Buffalo",
+    "id": 401869536,
+    "projectedHomeMargin": -3.74,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
+  },
+  "401869542": {
+    "actualHomeMargin": null,
+    "awayTeam": "San Diego State",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Boise State",
+    "id": 401869542,
+    "projectedHomeMargin": 16.786,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T01:00:00.000Z",
+    "week": 14
+  },
+  "401869545": {
+    "actualHomeMargin": null,
+    "awayTeam": "Texas",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Georgia",
+    "id": 401869545,
+    "projectedHomeMargin": 7.315,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T21:00:00.000Z",
+    "week": 14
+  },
+  "401869546": {
+    "actualHomeMargin": null,
+    "awayTeam": "Louisiana Tech",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Georgia Southern",
+    "id": 401869546,
+    "projectedHomeMargin": 7.951,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T00:00:00.000Z",
+    "week": 14
+  },
   "401869844": {
     "absoluteError": 8.3,
     "actualHomeMargin": -3,
@@ -9301,6 +9409,17 @@
     "recordedAt": "2026-11-15T22:56:58.405813+00:00",
     "startDate": "2026-11-21T17:00:00.000Z",
     "week": 12
+  },
+  "401872642": {
+    "actualHomeMargin": null,
+    "awayTeam": "Alabama A&M",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Prairie View A&M",
+    "id": 401872642,
+    "projectedHomeMargin": 1.99,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T19:00:00.000Z",
+    "week": 14
   },
   "401872643": {
     "absoluteError": 14.78,
@@ -20526,7 +20645,8 @@
     "week": 13
   },
   "401934102": {
-    "actualHomeMargin": null,
+    "absoluteError": 17.65,
+    "actualHomeMargin": 16,
     "awayTeam": "Incarnate Word",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Montana",
@@ -20535,6 +20655,94 @@
     "recordedAt": "2026-11-23T14:52:40.684175+00:00",
     "startDate": "2026-11-29T01:00:00.000Z",
     "week": 13
+  },
+  "401934103": {
+    "actualHomeMargin": null,
+    "awayTeam": "Northern Arizona",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "South Dakota",
+    "id": 401934103,
+    "projectedHomeMargin": 7.863,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-06T03:00:00.000Z",
+    "week": 14
+  },
+  "401934104": {
+    "actualHomeMargin": null,
+    "awayTeam": "North Dakota",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Mercer",
+    "id": 401934104,
+    "projectedHomeMargin": 1.323,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
+  },
+  "401934105": {
+    "actualHomeMargin": null,
+    "awayTeam": "Harvard",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Montana State",
+    "id": 401934105,
+    "projectedHomeMargin": 11.087,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T20:00:00.000Z",
+    "week": 14
+  },
+  "401934106": {
+    "actualHomeMargin": null,
+    "awayTeam": "Montana",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Tarleton State",
+    "id": 401934106,
+    "projectedHomeMargin": 7.9,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T21:00:00.000Z",
+    "week": 14
+  },
+  "401934107": {
+    "actualHomeMargin": null,
+    "awayTeam": "Weber State",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "South Dakota State",
+    "id": 401934107,
+    "projectedHomeMargin": 14.879,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T20:00:00.000Z",
+    "week": 14
+  },
+  "401934108": {
+    "actualHomeMargin": null,
+    "awayTeam": "Austin Peay",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Lamar",
+    "id": 401934108,
+    "projectedHomeMargin": 7.278,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T19:00:00.000Z",
+    "week": 14
+  },
+  "401934109": {
+    "actualHomeMargin": null,
+    "awayTeam": "Lehigh",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Stephen F. Austin",
+    "id": 401934109,
+    "projectedHomeMargin": 18.042,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T19:00:00.000Z",
+    "week": 14
+  },
+  "401934110": {
+    "actualHomeMargin": null,
+    "awayTeam": "Tennessee Tech",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Youngstown State",
+    "id": 401934110,
+    "projectedHomeMargin": 9.782,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
   },
   "401934184": {
     "absoluteError": 5.61,
@@ -21016,6 +21224,28 @@
     "startDate": "2026-11-28T18:00:00.000Z",
     "week": 13
   },
+  "401935693": {
+    "actualHomeMargin": null,
+    "awayTeam": "Central Missouri",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Southeastern Oklahoma State",
+    "id": 401935693,
+    "projectedHomeMargin": -2.184,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
+  },
+  "401935694": {
+    "actualHomeMargin": null,
+    "awayTeam": "Chadron State",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Northeastern State",
+    "id": 401935694,
+    "projectedHomeMargin": 6.295,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T19:00:00.000Z",
+    "week": 14
+  },
   "401935695": {
     "absoluteError": 36.84,
     "actualHomeMargin": -33,
@@ -21387,5 +21617,137 @@
     "recordedAt": "2026-11-22T15:47:42.815685+00:00",
     "startDate": "2026-11-28T05:00:00.000Z",
     "week": 13
+  },
+  "401937273": {
+    "actualHomeMargin": null,
+    "awayTeam": "Merchant Marine",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "SUNY Cortland",
+    "id": 401937273,
+    "projectedHomeMargin": 8.834,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
+  },
+  "401937274": {
+    "actualHomeMargin": null,
+    "awayTeam": "Hardin Simmons",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Wisconsin Platteville",
+    "id": 401937274,
+    "projectedHomeMargin": 11.768,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T18:00:00.000Z",
+    "week": 14
+  },
+  "401937275": {
+    "actualHomeMargin": null,
+    "awayTeam": "Utica",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Baldwin Wallace",
+    "id": 401937275,
+    "projectedHomeMargin": 8.398,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
+  },
+  "401937276": {
+    "actualHomeMargin": null,
+    "awayTeam": "DePauw",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Saint John's (MN)",
+    "id": 401937276,
+    "projectedHomeMargin": 11.339,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T18:00:00.000Z",
+    "week": 14
+  },
+  "401937277": {
+    "actualHomeMargin": null,
+    "awayTeam": "Christopher Newport",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Wheaton (IL)",
+    "id": 401937277,
+    "projectedHomeMargin": 8.73,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T18:00:00.000Z",
+    "week": 14
+  },
+  "401937278": {
+    "actualHomeMargin": null,
+    "awayTeam": "Mary Hardin Baylor",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Wisconsin Whitewater",
+    "id": 401937278,
+    "projectedHomeMargin": 8.892,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T18:00:00.000Z",
+    "week": 14
+  },
+  "401937279": {
+    "actualHomeMargin": null,
+    "awayTeam": "Wartburg",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Linfield",
+    "id": 401937279,
+    "projectedHomeMargin": 8.174,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T20:00:00.000Z",
+    "week": 14
+  },
+  "401937280": {
+    "actualHomeMargin": null,
+    "awayTeam": "Springfield",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Endicott",
+    "id": 401937280,
+    "projectedHomeMargin": 13.756,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T17:00:00.000Z",
+    "week": 14
+  },
+  "401937293": {
+    "actualHomeMargin": null,
+    "awayTeam": "Kutztown",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Slippery Rock",
+    "id": 401937293,
+    "projectedHomeMargin": 9.766,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T05:00:00.000Z",
+    "week": 14
+  },
+  "401937294": {
+    "actualHomeMargin": null,
+    "awayTeam": "Michigan Tech",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Ferris State",
+    "id": 401937294,
+    "projectedHomeMargin": 16.76,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T05:00:00.000Z",
+    "week": 14
+  },
+  "401937295": {
+    "actualHomeMargin": null,
+    "awayTeam": "Carson Newman",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "UNC Pembroke",
+    "id": 401937295,
+    "projectedHomeMargin": 1.26,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T05:00:00.000Z",
+    "week": 14
+  },
+  "401937297": {
+    "actualHomeMargin": null,
+    "awayTeam": "Harding",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "CSU Pueblo",
+    "id": 401937297,
+    "projectedHomeMargin": -1.091,
+    "recordedAt": "2026-11-29T13:31:35.265795+00:00",
+    "startDate": "2026-12-05T05:00:00.000Z",
+    "week": 14
   }
 }
