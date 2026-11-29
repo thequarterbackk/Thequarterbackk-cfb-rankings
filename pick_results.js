@@ -54,6 +54,11 @@ const weeklyPickResults = [
     right: 'North Dakota State, Miami (FL), Tulsa, Liberty, Fresno State, Notre Dame, Wake Forest, Louisiana Tech, Texas, UConn, Appalachian State, Florida, USC, Jacksonville State, Oregon State, Texas State, BYU',
     wrong: 'Boise State, Penn State, Ohio State',
   },
+  {
+    date: 'Nov. 28',
+    right: 'Georgia, Indiana, Ohio State, Wake Forest, BYU, Hawaii, Boise State, FIU, Arizona, North Texas, Notre Dame, Liberty, Tennessee, South Florida, Oklahoma State, North Carolina, Miami (FL)',
+    wrong: 'Alabama, Oregon, Pittsburgh',
+  },
 ];
 
 function pickCount(picks) {
