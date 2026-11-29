@@ -477,7 +477,8 @@
     "week": 13
   },
   "401856760": {
-    "actualHomeMargin": null,
+    "absoluteError": 33.4,
+    "actualHomeMargin": 63,
     "awayTeam": "Georgia Tech",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Georgia",
@@ -512,7 +513,8 @@
     "week": 13
   },
   "401856763": {
-    "actualHomeMargin": null,
+    "absoluteError": 9.58,
+    "actualHomeMargin": -3,
     "awayTeam": "Oklahoma",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Missouri",
@@ -523,7 +525,8 @@
     "week": 13
   },
   "401856764": {
-    "actualHomeMargin": null,
+    "absoluteError": 0.01,
+    "actualHomeMargin": 4,
     "awayTeam": "South Carolina",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Clemson",
@@ -534,7 +537,8 @@
     "week": 13
   },
   "401856765": {
-    "actualHomeMargin": null,
+    "absoluteError": 2.53,
+    "actualHomeMargin": -14,
     "awayTeam": "Tennessee",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Vanderbilt",
@@ -1116,7 +1120,8 @@
     "week": 13
   },
   "401856876": {
-    "actualHomeMargin": null,
+    "absoluteError": 17.73,
+    "actualHomeMargin": 32,
     "awayTeam": "Cincinnati",
     "forecastEngine": "v7-baseline",
     "homeTeam": "BYU",
@@ -1127,7 +1132,8 @@
     "week": 13
   },
   "401856877": {
-    "actualHomeMargin": null,
+    "absoluteError": 8.32,
+    "actualHomeMargin": 2,
     "awayTeam": "Kansas",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Oklahoma State",
@@ -1866,7 +1872,8 @@
     "week": 13
   },
   "401858312": {
-    "actualHomeMargin": null,
+    "absoluteError": 8.82,
+    "actualHomeMargin": 24,
     "awayTeam": "Duke",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Wake Forest",
@@ -1912,7 +1919,8 @@
     "week": 13
   },
   "401858316": {
-    "actualHomeMargin": null,
+    "absoluteError": 2.61,
+    "actualHomeMargin": 1,
     "awayTeam": "SMU",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Stanford",
@@ -1923,7 +1931,8 @@
     "week": 13
   },
   "401858317": {
-    "actualHomeMargin": null,
+    "absoluteError": 25.34,
+    "actualHomeMargin": -24,
     "awayTeam": "Virginia",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Virginia Tech",
@@ -2521,7 +2530,8 @@
     "week": 13
   },
   "401858538": {
-    "actualHomeMargin": null,
+    "absoluteError": 7.59,
+    "actualHomeMargin": 27,
     "awayTeam": "Purdue",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Indiana",
@@ -2532,7 +2542,8 @@
     "week": 13
   },
   "401858539": {
-    "actualHomeMargin": null,
+    "absoluteError": 1.9,
+    "actualHomeMargin": -1,
     "awayTeam": "Penn State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Maryland",
@@ -2566,7 +2577,8 @@
     "week": 13
   },
   "401858542": {
-    "actualHomeMargin": null,
+    "absoluteError": 5.89,
+    "actualHomeMargin": -4,
     "awayTeam": "Michigan State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Rutgers",
@@ -2577,7 +2589,8 @@
     "week": 13
   },
   "401858543": {
-    "actualHomeMargin": null,
+    "absoluteError": 44.74,
+    "actualHomeMargin": -35,
     "awayTeam": "USC",
     "forecastEngine": "v7-baseline",
     "homeTeam": "UCLA",
@@ -2858,7 +2871,8 @@
     "week": 12
   },
   "401860926": {
-    "actualHomeMargin": null,
+    "absoluteError": 6.84,
+    "actualHomeMargin": -21,
     "awayTeam": "Boise State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Colorado State",
@@ -2891,7 +2905,8 @@
     "week": 13
   },
   "401860929": {
-    "actualHomeMargin": null,
+    "absoluteError": 1.26,
+    "actualHomeMargin": 6,
     "awayTeam": "San Diego State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Washington State",
@@ -3417,7 +3432,8 @@
     "week": 13
   },
   "401862839": {
-    "actualHomeMargin": null,
+    "absoluteError": 0.37,
+    "actualHomeMargin": 10,
     "awayTeam": "Tulane",
     "forecastEngine": "v7-baseline",
     "homeTeam": "South Florida",
@@ -3464,7 +3480,8 @@
     "week": 13
   },
   "401862843": {
-    "actualHomeMargin": null,
+    "absoluteError": 2.68,
+    "actualHomeMargin": 15,
     "awayTeam": "UAB",
     "forecastEngine": "v7-baseline",
     "homeTeam": "North Texas",
@@ -3824,7 +3841,8 @@
     "week": 13
   },
   "401864550": {
-    "actualHomeMargin": null,
+    "absoluteError": 2.35,
+    "actualHomeMargin": 7,
     "awayTeam": "UTEP",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Northern Illinois",
@@ -4233,7 +4251,8 @@
     "week": 13
   },
   "401866475": {
-    "actualHomeMargin": null,
+    "absoluteError": 5.54,
+    "actualHomeMargin": -3,
     "awayTeam": "Massachusetts",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Bowling Green",
@@ -8884,7 +8903,8 @@
     "week": 11
   },
   "401871062": {
-    "actualHomeMargin": null,
+    "absoluteError": 17.27,
+    "actualHomeMargin": -14,
     "awayTeam": "Jacksonville State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Delaware",
@@ -20458,7 +20478,8 @@
     "week": 13
   },
   "401934098": {
-    "actualHomeMargin": null,
+    "absoluteError": 0.86,
+    "actualHomeMargin": 7,
     "awayTeam": "Austin Peay",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Illinois State",
@@ -20469,7 +20490,8 @@
     "week": 13
   },
   "401934099": {
-    "actualHomeMargin": null,
+    "absoluteError": 40.2,
+    "actualHomeMargin": 38,
     "awayTeam": "Western Illinois",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Weber State",
@@ -20492,7 +20514,8 @@
     "week": 13
   },
   "401934101": {
-    "actualHomeMargin": null,
+    "absoluteError": 16.49,
+    "actualHomeMargin": 33,
     "awayTeam": "Long Island University",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Northern Arizona",
@@ -21354,7 +21377,8 @@
     "week": 13
   },
   "401936275": {
-    "actualHomeMargin": null,
+    "absoluteError": 4.1,
+    "actualHomeMargin": 5,
     "awayTeam": "Central Washington",
     "forecastEngine": "v7-baseline",
     "homeTeam": "CSU Pueblo",
