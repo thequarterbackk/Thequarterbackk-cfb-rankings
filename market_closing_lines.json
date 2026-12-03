@@ -1994,11 +1994,11 @@
   "401858318": {
     "awayTeam": "Wake Forest",
     "gameId": "401858318",
-    "homeSpread": -3.5,
+    "homeSpread": -3.0,
     "homeTeam": "Miami (FL)",
     "kickoff": "2026-12-05T17:00:00.000Z",
     "modelHomeMargin": -3.214,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -3592,7 +3592,7 @@
     "homeSpread": -1.5,
     "homeTeam": "Army",
     "kickoff": "2026-12-12T20:00:00.000Z",
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 15
   },
@@ -8555,11 +8555,11 @@
   "401869532": {
     "awayTeam": "North Texas",
     "gameId": "401869532",
-    "homeSpread": -7.0,
+    "homeSpread": -6.5,
     "homeTeam": "UTSA",
     "kickoff": "2026-12-06T01:00:00.000Z",
     "modelHomeMargin": 2.99,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -8570,7 +8570,7 @@
     "homeTeam": "Utah",
     "kickoff": "2026-12-05T01:00:00.000Z",
     "modelHomeMargin": 3.158,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -8581,7 +8581,7 @@
     "homeTeam": "UCLA",
     "kickoff": "2026-12-06T01:00:00.000Z",
     "modelHomeMargin": -4.443,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "Bovada",
     "week": 14
   },
@@ -8592,7 +8592,7 @@
     "homeTeam": "Liberty",
     "kickoff": "2026-12-05T00:00:00.000Z",
     "modelHomeMargin": 12.76,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -8603,40 +8603,40 @@
     "homeTeam": "Buffalo",
     "kickoff": "2026-12-05T17:00:00.000Z",
     "modelHomeMargin": -3.74,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "Bovada",
     "week": 14
   },
   "401869542": {
     "awayTeam": "San Diego State",
     "gameId": "401869542",
-    "homeSpread": -16.5,
+    "homeSpread": -17.5,
     "homeTeam": "Boise State",
     "kickoff": "2026-12-05T01:00:00.000Z",
     "modelHomeMargin": 16.786,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
   "401869545": {
     "awayTeam": "Texas",
     "gameId": "401869545",
-    "homeSpread": -9.5,
+    "homeSpread": -8.5,
     "homeTeam": "Georgia",
     "kickoff": "2026-12-05T21:00:00.000Z",
     "modelHomeMargin": 7.315,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
   "401869546": {
     "awayTeam": "Louisiana Tech",
     "gameId": "401869546",
-    "homeSpread": -2.5,
+    "homeSpread": -3.0,
     "homeTeam": "Georgia Southern",
     "kickoff": "2026-12-05T00:00:00.000Z",
     "modelHomeMargin": 7.951,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "Bovada",
     "week": 14
   },
@@ -9619,7 +9619,7 @@
     "homeTeam": "Prairie View A&M",
     "kickoff": "2026-12-05T19:00:00.000Z",
     "modelHomeMargin": 1.99,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9642,7 +9642,7 @@
     "homeTeam": "New Mexico",
     "kickoff": "2026-12-05T02:00:00.000Z",
     "modelHomeMargin": 9.628,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9757,22 +9757,22 @@
   "401934103": {
     "awayTeam": "Northern Arizona",
     "gameId": "401934103",
-    "homeSpread": -9.5,
+    "homeSpread": -8.5,
     "homeTeam": "South Dakota",
     "kickoff": "2026-12-06T03:00:00.000Z",
     "modelHomeMargin": 7.863,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
   "401934104": {
     "awayTeam": "North Dakota",
     "gameId": "401934104",
-    "homeSpread": 7.5,
+    "homeSpread": 7.0,
     "homeTeam": "Mercer",
     "kickoff": "2026-12-05T17:00:00.000Z",
     "modelHomeMargin": 1.323,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9783,18 +9783,18 @@
     "homeTeam": "Montana State",
     "kickoff": "2026-12-05T20:00:00.000Z",
     "modelHomeMargin": 11.087,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
   "401934106": {
     "awayTeam": "Montana",
     "gameId": "401934106",
-    "homeSpread": -6.5,
+    "homeSpread": -7.0,
     "homeTeam": "Tarleton State",
     "kickoff": "2026-12-05T21:00:00.000Z",
     "modelHomeMargin": 7.9,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9805,7 +9805,7 @@
     "homeTeam": "South Dakota State",
     "kickoff": "2026-12-05T20:00:00.000Z",
     "modelHomeMargin": 14.879,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9816,7 +9816,7 @@
     "homeTeam": "Lamar",
     "kickoff": "2026-12-05T19:00:00.000Z",
     "modelHomeMargin": 7.278,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9827,7 +9827,7 @@
     "homeTeam": "Stephen F. Austin",
     "kickoff": "2026-12-05T19:00:00.000Z",
     "modelHomeMargin": 18.042,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -9838,7 +9838,7 @@
     "homeTeam": "Youngstown State",
     "kickoff": "2026-12-05T17:00:00.000Z",
     "modelHomeMargin": 9.782,
-    "observedAt": "2026-12-02T04:38:57.898006+00:00",
+    "observedAt": "2026-12-03T05:12:51.806393+00:00",
     "provider": "DraftKings",
     "week": 14
   }
