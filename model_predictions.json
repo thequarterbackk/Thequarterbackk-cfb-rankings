@@ -8405,7 +8405,8 @@
     "week": 14
   },
   "401869535": {
-    "actualHomeMargin": null,
+    "absoluteError": 15.76,
+    "actualHomeMargin": -3,
     "awayTeam": "Jacksonville State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Liberty",
@@ -8427,7 +8428,8 @@
     "week": 14
   },
   "401869542": {
-    "actualHomeMargin": null,
+    "absoluteError": 5.79,
+    "actualHomeMargin": 11,
     "awayTeam": "San Diego State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Boise State",
@@ -8449,7 +8451,8 @@
     "week": 14
   },
   "401869546": {
-    "actualHomeMargin": null,
+    "absoluteError": 16.05,
+    "actualHomeMargin": 24,
     "awayTeam": "Louisiana Tech",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Georgia Southern",
