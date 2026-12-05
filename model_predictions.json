@@ -8383,7 +8383,8 @@
     "week": 14
   },
   "401869533": {
-    "actualHomeMargin": null,
+    "absoluteError": 2.16,
+    "actualHomeMargin": 1,
     "awayTeam": "Texas Tech",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Utah",
@@ -9621,7 +9622,8 @@
     "week": 7
   },
   "401874049": {
-    "actualHomeMargin": null,
+    "absoluteError": 6.63,
+    "actualHomeMargin": 3,
     "awayTeam": "North Dakota State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "New Mexico",
