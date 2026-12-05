@@ -1992,6 +1992,7 @@
     "week": 13
   },
   "401858318": {
+    "actualHomeMargin": -3,
     "awayTeam": "Wake Forest",
     "gameId": "401858318",
     "homeSpread": -3.0,
@@ -3592,7 +3593,7 @@
     "homeSpread": -1.5,
     "homeTeam": "Army",
     "kickoff": "2026-12-12T20:00:00.000Z",
-    "observedAt": "2026-12-05T14:29:04.481115+00:00",
+    "observedAt": "2026-12-05T22:22:06.835389+00:00",
     "provider": "DraftKings",
     "week": 15
   },
@@ -8559,7 +8560,7 @@
     "homeTeam": "UTSA",
     "kickoff": "2026-12-06T01:00:00.000Z",
     "modelHomeMargin": 2.99,
-    "observedAt": "2026-12-05T14:29:04.481115+00:00",
+    "observedAt": "2026-12-05T22:22:06.835389+00:00",
     "provider": "DraftKings",
     "week": 14
   },
@@ -8578,11 +8579,11 @@
   "401869534": {
     "awayTeam": "Indiana",
     "gameId": "401869534",
-    "homeSpread": -14.0,
+    "homeSpread": -14.5,
     "homeTeam": "UCLA",
     "kickoff": "2026-12-06T01:00:00.000Z",
     "modelHomeMargin": -4.443,
-    "observedAt": "2026-12-05T14:29:04.481115+00:00",
+    "observedAt": "2026-12-05T22:22:06.835389+00:00",
     "provider": "Bovada",
     "week": 14
   },
@@ -8599,6 +8600,7 @@
     "week": 14
   },
   "401869536": {
+    "actualHomeMargin": -1,
     "awayTeam": "Toledo",
     "gameId": "401869536",
     "homeSpread": 7.5,
@@ -9766,11 +9768,12 @@
     "homeTeam": "South Dakota",
     "kickoff": "2026-12-06T03:00:00.000Z",
     "modelHomeMargin": 7.863,
-    "observedAt": "2026-12-05T14:29:04.481115+00:00",
+    "observedAt": "2026-12-05T22:22:06.835389+00:00",
     "provider": "DraftKings",
     "week": 14
   },
   "401934104": {
+    "actualHomeMargin": 41,
     "awayTeam": "North Dakota",
     "gameId": "401934104",
     "homeSpread": 6.5,
@@ -9815,6 +9818,7 @@
     "week": 14
   },
   "401934108": {
+    "actualHomeMargin": -6,
     "awayTeam": "Austin Peay",
     "gameId": "401934108",
     "homeSpread": 1.5,
@@ -9837,6 +9841,7 @@
     "week": 14
   },
   "401934110": {
+    "actualHomeMargin": 3,
     "awayTeam": "Tennessee Tech",
     "gameId": "401934110",
     "homeSpread": -12.5,
