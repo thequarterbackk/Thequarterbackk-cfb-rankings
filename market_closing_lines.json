@@ -3590,12 +3590,12 @@
   "401862844": {
     "awayTeam": "Navy",
     "gameId": "401862844",
-    "homeSpread": -1.5,
+    "homeSpread": -1.0,
     "homeTeam": "Army",
     "kickoff": "2026-12-12T20:00:00.000Z",
     "modelHomeMargin": 3.057,
-    "observedAt": "2026-12-06T18:55:30.683026+00:00",
-    "provider": "DraftKings",
+    "observedAt": "2026-12-06T21:57:05.704085+00:00",
+    "provider": "Bovada",
     "week": 15
   },
   "401864520": {
@@ -9657,6 +9657,16 @@
     "observedAt": "2026-12-04T22:35:14.675902+00:00",
     "provider": "Bovada",
     "week": 14
+  },
+  "401874295": {
+    "awayTeam": "Indiana",
+    "gameId": "401874295",
+    "homeSpread": 2.5,
+    "homeTeam": "BYU",
+    "kickoff": "2026-12-19T01:00:00.000Z",
+    "observedAt": "2026-12-06T21:57:05.704085+00:00",
+    "provider": "DraftKings",
+    "week": 16
   },
   "401891330": {
     "actualHomeMargin": 62,
