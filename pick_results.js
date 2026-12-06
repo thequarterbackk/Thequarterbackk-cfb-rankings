@@ -59,6 +59,12 @@ const weeklyPickResults = [
     right: 'Georgia, Indiana, Ohio State, Wake Forest, BYU, Hawaii, Boise State, FIU, Arizona, North Texas, Notre Dame, Liberty, Tennessee, South Florida, Oklahoma State, North Carolina, Miami (FL)',
     wrong: 'Alabama, Oregon, Pittsburgh',
   },
+  {
+    label: 'Championship Weekend',
+    date: 'Dec. 4–5',
+    right: 'Utah, Wake Forest, UTSA',
+    wrong: 'Boise State −17.5, North Dakota State, Buffalo, Texas, UCLA',
+  },
 ];
 
 function pickCount(picks) {
@@ -77,7 +83,7 @@ function renderPickResults() {
   let totalRight = 0;
   let totalWrong = 0;
 
-  weeklyPickResults.forEach(({ date, right, wrong }, index) => {
+  weeklyPickResults.forEach(({ label, date, right, wrong }, index) => {
     const week = index + 1;
     const wins = pickCount(right);
     const losses = pickCount(wrong);
@@ -92,7 +98,7 @@ function renderPickResults() {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'pick-week-toggle';
-    button.textContent = `Week ${week}`;
+    button.textContent = label ?? `Week ${week}`;
     button.setAttribute('aria-expanded', 'false');
     weekCell.append(button);
 
