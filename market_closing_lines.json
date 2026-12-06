@@ -3594,7 +3594,7 @@
     "homeTeam": "Army",
     "kickoff": "2026-12-12T20:00:00.000Z",
     "modelHomeMargin": 3.057,
-    "observedAt": "2026-12-06T04:01:48.410380+00:00",
+    "observedAt": "2026-12-06T13:40:21.318701+00:00",
     "provider": "DraftKings",
     "week": 15
   },
@@ -8555,6 +8555,7 @@
     "week": 11
   },
   "401869532": {
+    "actualHomeMargin": 1,
     "awayTeam": "North Texas",
     "gameId": "401869532",
     "homeSpread": -4.5,
@@ -8578,6 +8579,7 @@
     "week": 14
   },
   "401869534": {
+    "actualHomeMargin": 10,
     "awayTeam": "Indiana",
     "gameId": "401869534",
     "homeSpread": -14.5,
@@ -9765,6 +9767,7 @@
     "week": 13
   },
   "401934103": {
+    "actualHomeMargin": 7,
     "awayTeam": "Northern Arizona",
     "gameId": "401934103",
     "homeSpread": -7.5,
