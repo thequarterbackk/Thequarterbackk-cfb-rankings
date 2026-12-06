@@ -3593,7 +3593,8 @@
     "homeSpread": -1.5,
     "homeTeam": "Army",
     "kickoff": "2026-12-12T20:00:00.000Z",
-    "observedAt": "2026-12-05T22:22:06.835389+00:00",
+    "modelHomeMargin": 3.057,
+    "observedAt": "2026-12-06T04:01:48.410380+00:00",
     "provider": "DraftKings",
     "week": 15
   },
@@ -8624,6 +8625,7 @@
     "week": 14
   },
   "401869545": {
+    "actualHomeMargin": 17,
     "awayTeam": "Texas",
     "gameId": "401869545",
     "homeSpread": -8.5,
@@ -9619,6 +9621,7 @@
     "week": 12
   },
   "401872642": {
+    "actualHomeMargin": 2,
     "awayTeam": "Alabama A&M",
     "gameId": "401872642",
     "homeSpread": -1.5,
@@ -9785,6 +9788,7 @@
     "week": 14
   },
   "401934105": {
+    "actualHomeMargin": 29,
     "awayTeam": "Harvard",
     "gameId": "401934105",
     "homeSpread": -19.5,
@@ -9796,6 +9800,7 @@
     "week": 14
   },
   "401934106": {
+    "actualHomeMargin": 35,
     "awayTeam": "Montana",
     "gameId": "401934106",
     "homeSpread": -7.0,
@@ -9807,6 +9812,7 @@
     "week": 14
   },
   "401934107": {
+    "actualHomeMargin": 35,
     "awayTeam": "Weber State",
     "gameId": "401934107",
     "homeSpread": -21.0,
@@ -9830,6 +9836,7 @@
     "week": 14
   },
   "401934109": {
+    "actualHomeMargin": 45,
     "awayTeam": "Lehigh",
     "gameId": "401934109",
     "homeSpread": -17.5,

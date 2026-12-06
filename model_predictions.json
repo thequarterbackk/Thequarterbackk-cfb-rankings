@@ -3510,6 +3510,17 @@
     "startDate": "2026-11-28T21:00:00.000Z",
     "week": 13
   },
+  "401862844": {
+    "actualHomeMargin": null,
+    "awayTeam": "Navy",
+    "forecastEngine": "v7-baseline",
+    "homeTeam": "Army",
+    "id": 401862844,
+    "projectedHomeMargin": 3.057,
+    "recordedAt": "2026-12-06T04:01:43.868307+00:00",
+    "startDate": "2026-12-12T20:00:00.000Z",
+    "week": 15
+  },
   "401864520": {
     "absoluteError": 0.17,
     "actualHomeMargin": 14,
@@ -8443,7 +8454,8 @@
     "week": 14
   },
   "401869545": {
-    "actualHomeMargin": null,
+    "absoluteError": 9.68,
+    "actualHomeMargin": 17,
     "awayTeam": "Texas",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Georgia",
@@ -9417,7 +9429,8 @@
     "week": 12
   },
   "401872642": {
-    "actualHomeMargin": null,
+    "absoluteError": 0.01,
+    "actualHomeMargin": 2,
     "awayTeam": "Alabama A&M",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Prairie View A&M",
@@ -20698,7 +20711,8 @@
     "week": 14
   },
   "401934105": {
-    "actualHomeMargin": null,
+    "absoluteError": 17.91,
+    "actualHomeMargin": 29,
     "awayTeam": "Harvard",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Montana State",
@@ -20709,7 +20723,8 @@
     "week": 14
   },
   "401934106": {
-    "actualHomeMargin": null,
+    "absoluteError": 27.1,
+    "actualHomeMargin": 35,
     "awayTeam": "Montana",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Tarleton State",
@@ -20720,7 +20735,8 @@
     "week": 14
   },
   "401934107": {
-    "actualHomeMargin": null,
+    "absoluteError": 20.12,
+    "actualHomeMargin": 35,
     "awayTeam": "Weber State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "South Dakota State",
@@ -20743,7 +20759,8 @@
     "week": 14
   },
   "401934109": {
-    "actualHomeMargin": null,
+    "absoluteError": 26.96,
+    "actualHomeMargin": 45,
     "awayTeam": "Lehigh",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Stephen F. Austin",
@@ -21714,7 +21731,8 @@
     "week": 14
   },
   "401937279": {
-    "actualHomeMargin": null,
+    "absoluteError": 1.83,
+    "actualHomeMargin": 10,
     "awayTeam": "Wartburg",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Linfield",
@@ -21773,7 +21791,8 @@
     "week": 14
   },
   "401937297": {
-    "actualHomeMargin": null,
+    "absoluteError": 43.91,
+    "actualHomeMargin": -45,
     "awayTeam": "Harding",
     "forecastEngine": "v7-baseline",
     "homeTeam": "CSU Pueblo",
