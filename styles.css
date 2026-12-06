@@ -58,3 +58,35 @@
 @media (max-width: 460px) {
   .pick-results th, .pick-results td { padding: 8px 6px; }
 }
+
+.season-overview { --season-accent: #69f2c8; }
+.season-intro, .season-pitch {
+  padding: clamp(20px, 4vw, 42px);
+  background: linear-gradient(135deg, #102b39, var(--card));
+  border: 1px solid #33596a;
+  border-radius: 18px;
+}
+.season-kicker { color: var(--season-accent); font-weight: 750; margin: 0 0 12px; }
+.season-intro h2 { font-size: clamp(2rem, 5.6vw, 4rem); line-height: 1.04; max-width: 16ch; }
+.season-overview p { line-height: 1.65; max-width: 76ch; }
+.season-cutoff, .season-figure figcaption { color: var(--muted); }
+.season-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 12px;
+  margin: 18px 0 32px;
+}
+.season-stats div { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.season-stats dd { order: -1; color: var(--season-accent); font-size: 2rem; font-weight: 800; margin: 0 0 4px; }
+.season-stats dt { color: var(--muted); font-size: .94rem; }
+.season-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 4vw, 48px); }
+.season-split > * { min-width: 0; }
+.season-figure { margin: 0; }
+.season-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.season-figure figcaption { margin-top: 10px; }
+.season-split h3, .season-pitch h3 { margin-top: 0; }
+.season-split th { cursor: default; }
+.season-cards h4 { margin: 0; font-size: 1.15rem; }
+.season-pitch { margin-top: 30px; }
+.season-pitch p:last-child { margin-bottom: 0; }
+@media (max-width: 760px) { .season-split { grid-template-columns: 1fr; } }

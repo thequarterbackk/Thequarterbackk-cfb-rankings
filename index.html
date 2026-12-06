@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes">
 <title>Dynamic CFB Rankings</title>
 <meta name="description" content="A transparent college football ranking model driven by wins, scoring, defense, and dynamically validated opponent strength.">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=20261206-review">
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
 </head>
@@ -21,6 +21,7 @@
 </header>
 
 <nav class="tabs wrap" aria-label="Site sections">
+  <button class="tab" data-tab="season-2026">Season Overview</button>
   <button class="tab active" data-tab="rankings">Rankings</button>
   <button class="tab" data-tab="cfp-comparison">CFP Comparison</button>
   <button class="tab" data-tab="picks">Upcoming Picks</button><button class="tab" data-tab="lines">Weekly Model Lines</button>
@@ -33,6 +34,79 @@
 </nav>
 
 <main class="wrap">
+  <section id="season-2026" class="panel season-overview" aria-labelledby="season-2026-title">
+    <header class="season-intro">
+      <p class="season-kicker">2026 Season Review · Selection Day edition</p>
+      <h2 id="season-2026-title">Same 12 teams. A very different playoff.</h2>
+      <p>We spent the season building a transparent national ranking from the games played on the field. After conference championship weekend, the model put 13–0 Utah first and 12–1 Georgia second. The CFP swapped the top two. Apply the same selection rules and both fields still land on the same 12 teams.</p>
+      <p class="season-cutoff">This recap is frozen at Selection Day, December 6, 2026, with results through December 5. The live tabs continue through the postseason.</p>
+    </header>
+
+    <dl class="season-stats">
+      <div><dt>Playoff teams matched</dt><dd>12 of 12</dd></div>
+      <div><dt>Seeds changed</dt><dd>8 of 12</dd></div>
+      <div><dt>First-round matchups changed</dt><dd>4 of 4</dd></div>
+      <div><dt>Final Top 25 teams matched</dt><dd>19 of 25</dd></div>
+    </dl>
+
+    <div class="season-split">
+      <figure class="season-figure">
+        <a href="seasons/2026/cfp-selection-day.webp" aria-label="Open the full-size 2026 CFP comparison graphic">
+          <img src="seasons/2026/cfp-selection-day.webp" width="1600" height="1700" loading="lazy" decoding="async" alt="Selection Day infographic comparing all 12 seeds, the four first-round matchups, conference representation and the biggest differences from the model.">
+        </a>
+        <figcaption><a href="#cfp-comparison" data-section-link>Explore all 12 seeds, matchups and weekly CFP polls</a></figcaption>
+      </figure>
+      <div>
+        <h3>Where the committee differed most</h3>
+        <p>The same four teams earned byes, but the model would have given Indiana and Texas Tech home games in place of Texas and BYU. All six teams ranked only by the committee came from the Big Ten or SEC.</p>
+        <div class="table-wrap">
+          <table aria-label="Selection Day Top 25 conference representation">
+            <thead><tr><th scope="col">Conference</th><th scope="col">Model</th><th scope="col">CFP</th><th scope="col">Change</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Big Ten</th><td>5</td><td>8</td><td>+3</td></tr>
+              <tr><th scope="row">SEC</th><td>7</td><td>9</td><td>+2</td></tr>
+              <tr><th scope="row">ACC</th><td>3</td><td>2</td><td>−1</td></tr>
+              <tr><th scope="row">Group of Six</th><td>4</td><td>0</td><td>−4</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Florida gained 13 places versus the model, with Oklahoma and Wisconsin each gaining 12. Boise State (model No. 14), Louisville (No. 17) and UTSA (No. 18) were the three highest model teams left off the committee’s Top 25. Boise State still received the No. 12 playoff seed.</p>
+        <p>The tilt was clearest at the Top 25 cutoff. Across the 19 shared teams, the average ranking gap was just two places. Those differences show where the committee and the model disagreed. The committee’s intent remains unknown.</p>
+        <p><a href="https://collegefootballplayoff.com/news/2026/12/6/rankings">Official final CFP rankings</a></p>
+      </div>
+    </div>
+
+    <h3>What we built and tracked</h3>
+    <div class="season-cards cards">
+      <article class="card">
+        <h4>Rankings you can audit</h4>
+        <p>We combine a schedule-adjusted résumé, opponent-adjusted scoring and penalties based on the opponent’s rank at kickoff. The model starts from a common preseason baseline and leaves media polls and sportsbook odds out of the rankings.</p>
+        <a href="#method" data-section-link>How the model works</a>
+      </article>
+      <article class="card">
+        <h4>Weekly picks and predictions</h4>
+        <p>The recorded weekly card went <strong>191–57 (77.0%)</strong>, including championship weekend. Separately, the archived forecast logged <strong>14.41 points</strong> of average absolute margin error across 1,861 evaluated games. The walk-forward test covered 674 held-out FBS games, and the candidate forecast engine fell short of the threshold to replace the baseline.</p>
+        <a href="#picks" data-section-link>Weekly pick log</a> · <a href="#lines" data-section-link>Model lines</a>
+      </article>
+      <article class="card">
+        <h4>Playoff and expansion scenarios</h4>
+        <p>We tracked team forecasts and playoff paths, ran our model through the official 12-team rules, and replayed Selection Day with the 24-team format. The expanded fields shared 20 of 24 teams. Using the model rankings, the Group of Six would have four teams versus one under the committee’s rankings.</p>
+        <a href="#forecast" data-section-link>Season and CFP predictions</a>
+      </article>
+      <article class="card">
+        <h4>See the season unfold</h4>
+        <p>The conference ladder compares every league on the same rating scale. The heatmaps show matchup results and margins, and the ownership map follows how territory changes hands after each FBS game.</p>
+        <a href="#strength" data-section-link>Conference ladder</a> · <a href="#matrix" data-section-link>Results heatmap</a> · <a href="#ownership" data-section-link>Ownership map</a>
+      </article>
+    </div>
+
+    <aside class="season-pitch">
+      <h3>CFP, bring in @thequarterbackk</h3>
+      <p>We’re aiming to build the best publicly auditable college football ranking model in the country. The 2026 results make a case for giving it a national trial. Establishing a No. 1 claim would take a multi-season comparison against other national models on the same games and deadlines.</p>
+      <p>Hire <a href="https://x.com/thequarterbackk">@thequarterbackk</a> to develop and publish an independent ranking report every week. Show the team résumés, the biggest moves, the projected field, and where the model and committee disagree. Give fans a way to check the reasoning before Selection Day.</p>
+    </aside>
+  </section>
+
   <section id="rankings" class="panel active">
     <div class="section-head"><div><h2>Current Rankings</h2><p>Live model rankings include conference championships and update as remaining games go final. The December 6 snapshot is in CFP Comparison.</p><div class="page-stamp" data-update-stamp></div></div><input id="rankSearch" class="search" placeholder="Search team…" aria-label="Search rankings"></div>
     <div class="table-wrap"><table id="rankTable"><thead><tr><th data-key="Rank">Rank</th><th data-key="Team">Team</th><th data-key="Record">Record</th><th data-key="Final Rating">Rating</th><th data-key="Power Rating">Power</th><th data-key="Base Rating">Résumé</th><th data-key="Margin Adjustment">Scoring</th><th data-key="Loss Penalty">Loss penalty</th><th data-key="Rank Change">Move</th><th data-key="Points For">PF</th><th data-key="Points Allowed">PA</th><th data-key="Point Diff">Diff</th></tr></thead><tbody></tbody></table></div>
@@ -157,7 +231,7 @@
 <script src="heatmap_image.js?v=8.1"></script>
 <script src="forecast.js?v=20261206"></script>
 <script src="cfp_comparison.js?v=20261206-2"></script>
-<script src="app.js?v=20261206"></script>
+<script src="app.js?v=20261206-review"></script>
 <script src="pick_results.js?v=20261206-2"></script>
 <script src="chart_exports.js?v=8.1"></script>
 </body>
