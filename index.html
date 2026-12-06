@@ -48,6 +48,16 @@
         <a id="cfpSource" target="_blank" rel="noopener">Official CFP rankings archive</a>
       </div>
       <dl id="cfpSummary" class="cfp-summary" aria-live="polite"></dl>
+      <section id="cfpModelField" hidden aria-labelledby="cfpModelFieldHeading">
+        <h3 id="cfpModelFieldHeading">What if the model picked the playoff?</h3>
+        <p class="cfp-note">Uses the model rankings through December 5, the actual conference champions, and the 2026 CFP selection and seeding rules.</p>
+        <dl id="cfpFieldSummary" class="cfp-summary"></dl>
+        <p id="cfpFieldChanges" class="cfp-note"></p>
+        <div class="table-wrap"><table aria-label="Playoff seed comparison"><thead><tr><th scope="col">Seed</th><th scope="col">Your model</th><th scope="col">Official CFP</th></tr></thead><tbody id="cfpFieldSeeds"></tbody></table></div>
+        <h4>First-round matchups</h4>
+        <div class="table-wrap"><table aria-label="First-round matchup comparison"><thead><tr><th scope="col">Seeds</th><th scope="col">Your model</th><th scope="col">Official CFP</th></tr></thead><tbody id="cfpFieldMatchups"></tbody></table></div>
+        <p class="cfp-note"><a href="https://collegefootballplayoff.com/news/2026/11/2/cfp-sc-101" target="_blank" rel="noopener">Official 2026 CFP selection and seeding rules</a></p>
+      </section>
       <h3>Team-by-team comparison</h3>
       <p class="cfp-note">Rank gap = model rank − CFP rank. A positive gap means the CFP ranks the team higher. NR means outside the CFP Top 25.</p>
       <div class="cfp-controls">
@@ -146,7 +156,7 @@
 <script src="ladder.js?v=8.1"></script>
 <script src="heatmap_image.js?v=8.1"></script>
 <script src="forecast.js?v=20261206"></script>
-<script src="cfp_comparison.js?v=20261206"></script>
+<script src="cfp_comparison.js?v=20261206-2"></script>
 <script src="app.js?v=20261206"></script>
 <script src="pick_results.js?v=20261206-2"></script>
 <script src="chart_exports.js?v=8.1"></script>

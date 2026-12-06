@@ -9,7 +9,24 @@ function initCfpComparison() {
       if (!response.ok) throw new Error('CFP comparison data could not load');
       return response.json();
     })
-    .then(setupCfpComparison)
+    .then(data => {
+      setupCfpComparison(data);
+      return fetch('selection_2026.json')
+        .then(response => {
+          if (!response.ok) throw new Error('Selection Day data could not load');
+          return response.json();
+        })
+        .then(selection => {
+          renderModelPlayoff(data, selection);
+          const pollSelect = document.getElementById('cfpPoll');
+          const updateVisibility = () => {
+            document.getElementById('cfpModelField').hidden = pollSelect.value !== selection.released;
+          };
+          updateVisibility();
+          pollSelect.addEventListener('change', updateVisibility);
+        })
+        .catch(error => console.error(error));
+    })
     .catch(error => {
       status.textContent = 'CFP comparison is temporarily unavailable. Reopen this tab to retry.';
       cfpRequest = null;
@@ -113,4 +130,66 @@ function setupCfpComparison({polls, teams, source}) {
   }
   element('cfpStatus').hidden = true;
   element('cfpContent').hidden = false;
+}
+
+
+function modelPlayoffField(rankedTeams, conferences, selection) {
+  const groupOfSix = new Set([
+    'American Athletic', 'Conference USA', 'Mid-American', 'Mountain West', 'Pac-12', 'Sun Belt',
+  ]);
+  const ordered = [...rankedTeams].sort((a, b) => a.rank - b.rank);
+  const groupQualifier = ordered.find(row => groupOfSix.has(conferences[row.team]))?.team;
+  // The committee's Group of Six pick can differ from the model's eligible team.
+  const champions = new Set(selection.automaticBids.filter(team => team !== selection.groupBid));
+  const selected = new Set(champions);
+  if (groupQualifier) selected.add(groupQualifier);
+  const notreDame = ordered.find(row => row.team === 'Notre Dame');
+  if (notreDame?.rank <= 12) selected.add(notreDame.team);
+  for (const row of ordered) {
+    if (selected.size === 12) break;
+    selected.add(row.team);
+  }
+  return ordered.filter(row => selected.has(row.team)).map(row => ({
+    ...row,
+    bid: champions.has(row.team) ? 'Conference champion'
+      : row.team === groupQualifier ? 'Group of Six bid'
+      : row.team === 'Notre Dame' && row.rank <= 12 ? 'Notre Dame top-12 guarantee'
+      : 'At-large',
+  }));
+}
+
+function renderModelPlayoff({polls, teams}, selection) {
+  const snapshot = polls.find(poll => poll.released === selection.released);
+  if (!snapshot) return;
+  const model = modelPlayoffField(snapshot.model, teams, selection);
+  const official = [...selection.cfp.slice(0, 11), selection.groupBid];
+  const modelNames = model.map(row => row.team);
+  const onlyModel = modelNames.filter(team => !official.includes(team));
+  const onlyOfficial = official.filter(team => !modelNames.includes(team));
+  const matchups = [[12, 5], [11, 6], [10, 7], [9, 8]];
+  const slots = modelNames.filter((team, i) => team === official[i]).length;
+  const sharedByes = modelNames.slice(0, 4).filter(team => official.slice(0, 4).includes(team)).length;
+  const sharedMatchups = matchups.filter(([away, home]) =>
+    modelNames[away - 1] === official[away - 1] && modelNames[home - 1] === official[home - 1]).length;
+  const summary = [
+    ['Teams in both fields', `${12 - onlyModel.length} of 12`],
+    ['Seed slots changed', `${12 - slots} of 12`],
+    ['Same bye teams', `${sharedByes} of 4`],
+    ['First-round games changed', `${4 - sharedMatchups} of 4`],
+  ];
+  document.getElementById('cfpFieldSummary').innerHTML = summary.map(([label, value]) =>
+    `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('');
+  document.getElementById('cfpFieldChanges').textContent = onlyModel.length
+    ? `Model field only · ${onlyModel.join(', ')}. Official field only · ${onlyOfficial.join(', ')}.`
+    : 'Both fields have the same 12 teams.';
+  document.getElementById('cfpFieldSeeds').innerHTML = model.map(({team, rank, bid}, i) => {
+    const seed = i + 1;
+    return `<tr><th scope="row">${seed}${seed <= 4 ? ' · Bye' : ''}</th>
+      <td><strong>${esc(team)}</strong> <span class="cfp-note">· Rank #${rank} · ${esc(bid)}</span></td>
+      <td>${esc(official[i])}</td></tr>`;
+  }).join('');
+  document.getElementById('cfpFieldMatchups').innerHTML = matchups.map(([away, home]) =>
+    `<tr><th scope="row">#${away} at #${home}</th>
+      <td>${esc(modelNames[away - 1])} at ${esc(modelNames[home - 1])}</td>
+      <td>${esc(official[away - 1])} at ${esc(official[home - 1])}</td></tr>`).join('');
 }
