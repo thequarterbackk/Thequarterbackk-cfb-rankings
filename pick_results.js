@@ -123,7 +123,7 @@ function renderPickResults() {
   });
 
   document.getElementById('pickOverallRecord').textContent =
-    `Overall record · ${totalRight}–${totalWrong} (${pickAccuracy(totalRight, totalWrong)})`;
+    `Recorded weekly picks · ${totalRight}–${totalWrong} (${pickAccuracy(totalRight, totalWrong)})`;
 }
 
 renderPickResults();

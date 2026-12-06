@@ -18,6 +18,8 @@ on:
 
       - "cfp_comparison.py"
 
+      - "selection_2026.json"
+
       - "test_*.py"
 
       - ".github/workflows/update-rankings.yml"

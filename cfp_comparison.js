@@ -30,7 +30,7 @@ function setupCfpComparison({polls, teams, source}) {
   const signed = value => value > 0 ? '+' + value : String(value);
   const gapClass = value => value > 0 ? 'move-up' : value < 0 ? 'move-down' : 'move-flat';
 
-  pollSelect.replaceChildren(...polls.map(poll => new Option(dateLabel(poll.released), poll.released)));
+  pollSelect.replaceChildren(...polls.map(poll => new Option((poll.released === '2026-12-06' ? 'Final · ' : '') + dateLabel(poll.released), poll.released)));
   conferenceSelect.replaceChildren(new Option('All conferences', ''),
     ...conferences.map(conference => new Option(conference, conference)));
   element('cfpSource').href = source;
@@ -58,7 +58,10 @@ function setupCfpComparison({polls, teams, source}) {
       ['Top 10 overlap', shared10 + ' of 10'],
       ['Largest measured gap', largestShift ? largestShift.team + ' (' + signed(largestShift.gap) + ')' : '—']
     ];
+    const final = selected.released === '2026-12-06';
     element('cfpCutoff').textContent = 'Games through ' + dateLabel(selected.through);
+    element('cfpSource').href = final ? 'https://collegefootballplayoff.com/news/2026/12/6/rankings' : source;
+    element('cfpSource').textContent = final ? 'Official final CFP rankings' : 'Official CFP rankings archive';
     element('cfpSummary').innerHTML = stats.map(([label, value]) =>
       `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('');
 

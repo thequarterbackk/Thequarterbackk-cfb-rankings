@@ -29,6 +29,8 @@ function updateStamp(){
     text=`Last updated: ${dt.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'})}`;
   }
   document.getElementById('globalStamp').textContent=text;
+  if(DATA.meta.selectionDay) document.getElementById('seasonPhase').textContent=
+    (DATA.seasonForecast?.championFinal ? '2026 season complete' : '2026 postseason · CFP field set')+' · ';
   document.querySelectorAll('[data-update-stamp]').forEach(el=>el.textContent=text);
 }
 
@@ -52,7 +54,7 @@ function renderPicks(){
     const conf=String(r.Confidence||'').replaceAll(' ','-');
     const siteLabel=r.Site==='Home'?'Home vs.':r.Site==='Away'?'Away at':'Neutral vs.';
     return `<article class="card"><div class="pickrank">PICK #${esc(r['Pick Rank'])}</div><h3>${esc(r.Team)}</h3><p>Win probability: <strong>${esc(r['Win Probability']??'N/A')}%</strong> · Model spread: <strong>${esc(r['Model Spread']??'N/A')}</strong> · Cover: <strong>${esc(r['Cover Pick']??'N/A')}</strong> (${esc(r['Cover Confidence']??'N/A')}%)</p><div class="versus">${siteLabel} ${esc(r.Opponent)}</div><div class="metrics"><div class="metric"><b>#${esc(r['Dynamic Rank'])}</b><span>Current rank</span></div><div class="metric"><b>${fmt(r['Final Rating'])}</b><span>Rating</span></div><div class="metric"><b>${fmt(r['Model Edge'])}</b><span>Model edge</span></div><div class="metric"><b>${esc(r.Record)}</b><span>Record</span></div></div><span class="conf ${conf}">${esc(r.Confidence)}</span></article>`;
-  }).join('');
+  }).join('') || '<p class="map-status">No upcoming FBS picks in the current schedule.</p>';
 }
 
 function renderMatrix(){

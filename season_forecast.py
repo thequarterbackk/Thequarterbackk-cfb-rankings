@@ -37,7 +37,58 @@ def select_field(rows, metadata, champions):
     return [dict(r,seed=i+1,bid='Automatic' if r['Team'] in auto else 'Notre Dame top 12' if r['Team']=='Notre Dame' else 'At-large')
             for i,r in enumerate(r for r in rows if r['Team'] in selected)]
 
-def build_forecast(games,completed,metadata,power,home_edge,penalty_fn,sigma=17):
+def build_selection_forecast(games, completed, rankings, power, home_edge, sigma, selection):
+    by_team = {row['Team']: row for row in rankings}
+    selected = selection['cfp'][:11] + [selection['groupBid']]
+    field = []
+    for seed, team in enumerate(selected, 1):
+        bid = ('Automatic' if team in selection['automaticBids'] else
+               'Notre Dame top 12' if team == 'Notre Dame' else 'At-large')
+        field.append(dict(by_team[team], seed=seed, bid=bid))
+
+    postseason = {
+        frozenset((g['homeTeam'], g['awayTeam'])): g
+        for g in games if g.get('seasonType') == 'postseason'
+    }
+
+    def match(home, away, neutral=True):
+        scheduled = postseason.get(frozenset((home, away)))
+        if scheduled and scheduled.get('completed') and None not in (scheduled['homePoints'], scheduled['awayPoints']):
+            winner = scheduled['homeTeam'] if scheduled['homePoints'] > scheduled['awayPoints'] else scheduled['awayTeam']
+            return dict(scheduled, winner=winner)
+        fixture = scheduled or {'homeTeam': home, 'awayTeam': away, 'neutralSite': neutral}
+        return project_game(fixture, completed, power, home_edge, sigma)
+
+    first = [match(selected[h-1], selected[a-1], False) for h, a in [(5,12), (8,9), (6,11), (7,10)]]
+    quarters = [match(selected[s-1], first[i]['winner']) for s, i in [(1,1), (4,0), (2,3), (3,2)]]
+    semis = [match(quarters[i]['winner'], quarters[i+1]['winner']) for i in (0, 2)]
+    final = [match(semis[0]['winner'], semis[1]['winner'])]
+    labels = ['First round · Dec 18–19', 'Quarterfinals · Dec 30 / Jan 1',
+              'Semifinals · Jan 14–15', 'National championship · Jan 25']
+    remaining = [
+        project_game(g, completed, power, home_edge, sigma)
+        for g in games if not g.get('completed') and g.get('startDate')
+        and g['homeTeam'] in by_team and g['awayTeam'] in by_team
+    ]
+    return {
+        'official': True, 'source': selection['source'],
+        'games': sorted(remaining, key=lambda g: g['startDate']),
+        'weeklyFields': [{'label': 'Official CFP field · Dec. 6', 'field': field}],
+        'conferenceTitles': sorted(
+            (dict(g, winner=g['homeTeam'] if g['homePoints'] > g['awayPoints'] else g['awayTeam'])
+             for g in completed if g['id'] in selection['titleGameIds']),
+            key=lambda g: (g['startDate'], g['id']),
+        ),
+        'rounds': [{'label': label, 'games': gs} for label, gs in zip(labels, (first, quarters, semis, final))],
+        'champion': final[0]['winner'], 'championFinal': not final[0].get('projected'),
+    }
+
+
+def build_forecast(games,completed,metadata,power,home_edge,penalty_fn,sigma=17,selection=None):
+    if selection:
+        rankings, _, _ = resume_rankings(completed, [t['team'] for t in metadata], penalty_fn)
+        return build_selection_forecast(games, completed, rankings, power, home_edge, sigma, selection)
+
     names=[t['team'] for t in metadata];conf={t['team']:t.get('conference') for t in metadata}
     scenario=list(completed);projections=[];snapshots=[];champions={}
     remaining=[g for g in games if not g.get('completed') and (g['homeTeam'] in names or g['awayTeam'] in names)]

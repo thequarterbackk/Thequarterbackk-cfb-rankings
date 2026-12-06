@@ -1,0 +1,17 @@
+{
+  "released": "2026-12-06",
+  "through": "2026-12-05",
+  "source": "https://collegefootballplayoff.com/news/2026/12/6/rankings",
+  "cfp": [
+    "Georgia", "Utah", "Notre Dame", "Wake Forest", "Texas", "Tennessee",
+    "Miami (FL)", "BYU", "Indiana", "Texas Tech", "Iowa", "USC", "Alabama",
+    "Oklahoma", "UCLA", "Arizona", "Oregon", "Houston", "Florida",
+    "Ohio State", "Ole Miss", "Washington", "Auburn", "Kentucky", "Wisconsin"
+  ],
+  "groupBid": "Boise State",
+  "automaticBids": ["Georgia", "Utah", "Wake Forest", "Indiana", "Boise State"],
+  "titleGameIds": [
+    401869535, 401869546, 401869533, 401869542, 401874049,
+    401858318, 401869536, 401869545, 401869532, 401869534
+  ]
+}

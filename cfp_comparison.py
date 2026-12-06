@@ -3,10 +3,12 @@ import json
 import re
 import urllib.request
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 SOURCE = 'https://collegefootballplayoff.com/sports/2026/8/9/wk-x-wk-rankings'
 EASTERN = ZoneInfo('America/New_York')
+SELECTION = json.loads(Path(__file__).with_name('selection_2026.json').read_text())
 # The Nov. 17 release included a Sunday game. Selection Day follows title games.
 CUTOFFS_2026 = {
     'NOVEMBER 3': ('2026-11-03', '2026-10-31'),
@@ -85,7 +87,7 @@ def build_comparison(polls, games, team_meta, compute_rankings, previous=None):
     )}
 
 
-def refresh_comparison(path, games, team_meta, compute_rankings, include_title_games=None):
+def refresh_comparison(path, games, team_meta, compute_rankings):
     previous = json.loads(path.read_text()) if path.exists() else None
     try:
         with urllib.request.urlopen(SOURCE, timeout=20) as response:
@@ -93,13 +95,10 @@ def refresh_comparison(path, games, team_meta, compute_rankings, include_title_g
     except (OSError, ValueError) as error:
         print(f'CFP archive refresh failed: {error}. Reusing published polls.')
         polls = previous['polls'] if previous else []
-    if not polls:
-        return
     # Rebuild previous releases too, in case past scores or model rules change.
     by_release = {row['released']: row for row in (previous or {}).get('polls', [])}
     by_release.update({row['released']: row for row in polls})
-    if include_title_games and '2026-12-06' in by_release:
-        games = include_title_games(games, team_meta)
+    by_release[SELECTION['released']] = SELECTION
     comparison = build_comparison(
         [{key: row[key] for key in ('released', 'through', 'cfp')} for row in by_release.values()],
         games, team_meta, compute_rankings, previous,

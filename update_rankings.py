@@ -6,7 +6,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from model_core import WIN_QUALITY_WEIGHT, resume_rankings, walk_forward
 from season_forecast import build_forecast
-from cfp_comparison import refresh_comparison
+from cfp_comparison import SELECTION, refresh_comparison
 
 ROOT=Path(__file__).resolve().parent
 DATA_PATH=ROOT/'data.json'
@@ -195,7 +195,7 @@ def weekly_lines(games, completed, names, ratings, home_edge):
     now=datetime.now(timezone.utc)
     future=[]
     for g in games:
-        if is_final(g) or g['homeTeam'] not in ratings or g['awayTeam'] not in ratings:continue
+        if is_final(g) or g['homeTeam'] not in names or g['awayTeam'] not in names:continue
         try: dt=datetime.fromisoformat(g['startDate'].replace('Z','+00:00'))
         except (AttributeError,ValueError):continue
         if dt>=now:future.append(g)
@@ -206,7 +206,7 @@ def weekly_lines(games, completed, names, ratings, home_edge):
         if g['week']!=week:continue
         h,a=g['homeTeam'],g['awayTeam']
         margin=ratings[h]-ratings[a]+(0 if g['neutralSite'] else home_edge)
-        output.append({'id':g['id'],'homeAdvantage':round(0 if g['neutralSite'] else home_edge,3),'projectedHomeMargin':round(margin,3),'week':week,'startDate':g['startDate'],'homeTeam':h,'awayTeam':a,'favorite':h if margin>=0 else a,'spread':-round(abs(margin)*2)/2,'homePower':round(ratings[h],2),'awayPower':round(ratings[a],2)})
+        output.append({'id':g['id'],'homeAdvantage':round(0 if g['neutralSite'] else home_edge,3),'projectedHomeMargin':round(margin,3),'seasonType':g['seasonType'],'week':week,'startDate':g['startDate'],'homeTeam':h,'awayTeam':a,'favorite':h if margin>=0 else a,'spread':-round(abs(margin)*2)/2,'homePower':round(ratings[h],2),'awayPower':round(ratings[a],2)})
     return sorted(output,key=lambda x:x['startDate'] or '')
 
 
@@ -240,10 +240,12 @@ def fetch_market_lines(all_games):
     for g in all_games:
         try: dt=datetime.fromisoformat((g['startDate'] or '').replace('Z','+00:00'))
         except ValueError:continue
-        if not is_final(g) and now<=dt<=now+timedelta(days=15):weeks.add(g['week'])
+        if not is_final(g) and now<=dt<=now+timedelta(days=15):weeks.add((g['seasonType'], g['week'] if g['seasonType']=='regular' else None))
     result={}
-    for week in sorted(weeks):
-        try: market_games=api_get('/lines',{'year':SEASON,'week':week,'seasonType':'regular'})
+    for season_type, week in sorted(weeks):
+        params={'year':SEASON,'seasonType':season_type}
+        if week is not None: params['week']=week
+        try: market_games=api_get('/lines',params)
         except Exception as exc:
             print('Market lines unavailable for week',week,exc)
             continue
@@ -432,25 +434,32 @@ def build_picks(all_games, rankings, fbs_names):
     for i,r in enumerate(out[:20],1):r['Pick Rank']=i
     return out[:20]
 
-def include_cfp_title_games(games, team_meta):
-    # CFBD may classify title games as postseason. Replay them together in the
-    # championship week, with the regular-season résumé frozen at entry.
+def merge_schedules(regular, postseason, fbs_names):
+    """Merge CFBD seasons without counting conference championships twice."""
+    by_id = {game['id']: game for game in regular}
+    fbs = set(fbs_names)
     eastern = ZoneInfo('America/New_York')
-    conferences = {team['team']: team['conference'] for team in team_meta}
-    def date_et(game):
-        return datetime.fromisoformat(game['startDate']).astimezone(eastern).date().isoformat()
-
-    regular = [game for game in games if game.get('startDate') and date_et(game) < '2026-12-04']
-    title_week = max((game['week'] for game in regular), default=0) + 1
-    postseason = api_get('/games', {'year': SEASON, 'seasonType': 'postseason', 'classification': 'fbs'})
-    by_id = {game['id']: game for game in games}
-    for game in [*games, *(normalize_game(row) for row in postseason)]:
-        conference = conferences.get(game['homeTeam'])
-        if (conference and conference == conferences.get(game['awayTeam'])
-                and is_final(game) and game.get('startDate')
-                and '2026-12-04' <= date_et(game) <= '2026-12-05'):
-            by_id[game['id']] = {**game, 'week': title_week}
+    for game in postseason:
+        if not {game['homeTeam'], game['awayTeam']} <= fbs:
+            continue
+        existing = by_id.get(game['id'])
+        if existing and (is_final(existing) or not is_final(game)):
+            continue
+        if game['id'] in SELECTION['titleGameIds']:
+            week = 14
+            season_type = 'regular'
+        elif game.get('startDate'):
+            day = datetime.fromisoformat(game['startDate']).astimezone(eastern).date()
+            opening = datetime(2026, 12, 14).date()
+            if day < opening:
+                continue
+            week = 16 + (day - opening).days // 7
+            season_type = 'postseason'
+        else:
+            continue
+        by_id[game['id']] = {**game, 'week': week, 'seasonType': season_type}
     return list(by_id.values())
+
 
 def main():
     global CURRENT_FORECAST_ENGINE
@@ -471,7 +480,9 @@ def main():
     # Refresh market snapshots hourly, even when no games have finished.
 
     raw_games=api_get('/games',{'year':SEASON,'seasonType':'regular'})
-    all_games=[normalize_game(g) for g in raw_games]
+    postseason=api_get('/games',{'year':SEASON,'seasonType':'postseason','classification':'fbs'})
+    all_games=merge_schedules([normalize_game(g) for g in raw_games],
+                              [normalize_game(g) for g in postseason],fbs_names)
     completed=[g for g in all_games if is_final(g)]
     rankings,hidden_non_fbs_strength,relevant=compute_rankings(completed,fbs_names)
     validate_rankings(rankings,fbs_names)
@@ -488,13 +499,12 @@ def main():
     matrix=build_matrix(completed,fbs_names)
     picks=predictive_picks(lines,rankings,fbs_names)
     eastern=datetime.now(ZoneInfo('America/New_York')).isoformat(timespec='seconds')
-    data={'meta':{'season':SEASON,'lastUpdated':eastern,'updateMode':'Automatic final-score refresh via CFBD + GitHub Actions','modelVersion':'Schedule-adjusted résumé + win quality + robust power + frozen rank penalties v9'},'rankings':rankings,'modelBacktest':backtest,'modelInputs':{'completedGames':relevant,'rankingWeights':{'resume':1000,'winQuality':WIN_QUALITY_WEIGHT,'robustPower':10},'marginCap':35,'lossWeights':{'base':50,'rankGap':2,'margin':2}},'modelLines':lines,'marketStats':market_stats,'modelAccuracy':accuracy,'probabilityMeta':probability_meta,'homeFieldEstimate':round(home_edge,3),'picks':picks,'matrix':matrix,'teamMeta':team_meta,'ownershipGames':sorted([g for g in completed if g['homeTeam'] in set(fbs_names) and g['awayTeam'] in set(fbs_names)],key=lambda g:(g.get('startDate') or '',g.get('id') or 0))}
-    data['seasonForecast']=build_forecast(all_games,completed,team_meta,power,home_edge,loss_penalty,probability_meta['sigma'])
+    data={'meta':{'season':SEASON,'selectionDay':SELECTION['released'],'lastUpdated':eastern,'updateMode':'Automatic final-score refresh via CFBD + GitHub Actions','modelVersion':'Schedule-adjusted résumé + win quality + robust power + frozen rank penalties v9'},'rankings':rankings,'modelBacktest':backtest,'modelInputs':{'completedGames':relevant,'rankingWeights':{'resume':1000,'winQuality':WIN_QUALITY_WEIGHT,'robustPower':10},'marginCap':35,'lossWeights':{'base':50,'rankGap':2,'margin':2}},'modelLines':lines,'marketStats':market_stats,'modelAccuracy':accuracy,'probabilityMeta':probability_meta,'homeFieldEstimate':round(home_edge,3),'picks':picks,'matrix':matrix,'teamMeta':team_meta,'ownershipGames':sorted([g for g in completed if g['homeTeam'] in set(fbs_names) and g['awayTeam'] in set(fbs_names)],key=lambda g:(g.get('startDate') or '',g.get('id') or 0))}
+    data['seasonForecast']=build_forecast(all_games,completed,team_meta,power,home_edge,loss_penalty,probability_meta['sigma'],selection=SELECTION)
     DATA_PATH.write_text(json.dumps(data,separators=(',',':')))
     if SEASON == 2026:
         try:
-            refresh_comparison(ROOT / 'cfp_comparison.json', relevant, team_meta, compute_rankings,
-                               include_cfp_title_games)
+            refresh_comparison(ROOT / 'cfp_comparison.json', relevant, team_meta, compute_rankings)
         except (OSError, ValueError) as error:
             print(f'CFP comparison could not refresh: {error}')
     state={'last_full_refresh':now.isoformat(),'seen_completed_ids':sorted({str(g['id']) for g in completed if g['id'] is not None}),'last_updated':eastern}

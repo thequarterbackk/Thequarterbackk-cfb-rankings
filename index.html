@@ -16,7 +16,7 @@
     <h1>Dynamic CFB Rankings</h1>
     <p class="lede">No preseason bias. No poll reputation. Rankings use current-season results, schedule strength, bounded scoring margins, and frozen game-time loss penalties.</p>
     <div class="formula">Schedule-adjusted résumé + bounded opponent-adjusted scoring − frozen game-time loss penalties</div>
-    <div class="live-line"><span class="live-dot"></span><span id="globalStamp">Loading update status…</span></div>
+    <div class="live-line"><span class="live-dot"></span><span id="seasonPhase"></span><span id="globalStamp">Loading update status…</span></div>
   </div>
 </header>
 
@@ -34,7 +34,7 @@
 
 <main class="wrap">
   <section id="rankings" class="panel active">
-    <div class="section-head"><div><h2>Current Rankings</h2><p>Current-season schedule-adjusted rankings. Search or sort the table.</p><div class="page-stamp" data-update-stamp></div></div><input id="rankSearch" class="search" placeholder="Search team…" aria-label="Search rankings"></div>
+    <div class="section-head"><div><h2>Current Rankings</h2><p>Live model rankings include conference championships and update as remaining games go final. The December 6 snapshot is in CFP Comparison.</p><div class="page-stamp" data-update-stamp></div></div><input id="rankSearch" class="search" placeholder="Search team…" aria-label="Search rankings"></div>
     <div class="table-wrap"><table id="rankTable"><thead><tr><th data-key="Rank">Rank</th><th data-key="Team">Team</th><th data-key="Record">Record</th><th data-key="Final Rating">Rating</th><th data-key="Power Rating">Power</th><th data-key="Base Rating">Résumé</th><th data-key="Margin Adjustment">Scoring</th><th data-key="Loss Penalty">Loss penalty</th><th data-key="Rank Change">Move</th><th data-key="Points For">PF</th><th data-key="Points Allowed">PA</th><th data-key="Point Diff">Diff</th></tr></thead><tbody></tbody></table></div>
   </section>
 
@@ -75,7 +75,7 @@
   </section>
 
   <section id="picks" class="panel">
-    <div class="section-head"><div><h2>Upcoming Picks</h2><p>The model's 20 highest-confidence FBS-vs-FBS straight-up winners. These are model confidence rankings, not guarantees or sportsbook probabilities.</p><div class="page-stamp" data-update-stamp></div></div></div>
+    <div class="section-head"><div><h2>Upcoming Picks</h2><p>Archived weekly picks and up to 20 straight-up model picks from the next scheduled FBS slate.</p><div class="page-stamp" data-update-stamp></div></div></div>
     <section class="pick-results" aria-labelledby="pickOverallRecord">
       <h3 id="pickOverallRecord">Overall record</h3>
       <p>2026 parlay picks through Nov. 28, including Coastal Carolina’s bye week.</p>
@@ -90,20 +90,20 @@
     <div id="pickCards" class="cards"></div>
   </section>
 
-  <section id="lines" class="panel"><h2>Weekly Model Lines</h2><p>Opponent-adjusted projections, independent of sportsbook lines. FBS games only.</p><div class="page-stamp" data-update-stamp></div><p id="lineAccuracy" class="map-status"></p><p class="map-status">*Vegas line is the latest observed pre-kickoff market quote, not a guaranteed official closing line. Missing quotes display N/A. Market data never affects rankings or model predictions.</p><h3>Weekly performance against Vegas</h3><div class="table-wrap"><table><thead><tr><th>Week</th><th>Wins</th><th>Losses</th><th>Pushes</th><th>Win rate</th><th>Margin MAE</th></tr></thead><tbody id="weeklyVegasBody"></tbody></table></div><div class="table-wrap"><table><thead><tr><th>Kickoff (ET)</th><th>Matchup</th><th>Favorite</th><th>Model spread</th><th>Vegas line*</th><th>Model edge</th><th>Win confidence</th><th>Cover pick</th><th>Cover confidence</th></tr></thead><tbody id="linesBody"></tbody></table></div></section>
+  <section id="lines" class="panel"><h2>Weekly Model Lines</h2><p>Opponent-adjusted spreads for the next FBS slate, with archived weekly performance below.</p><div class="page-stamp" data-update-stamp></div><p id="lineAccuracy" class="map-status"></p><p class="map-status">*Vegas line is the latest observed pre-kickoff market quote, not a guaranteed official closing line. Missing quotes display N/A. Market data never affects rankings or model predictions.</p><h3>Weekly performance against Vegas</h3><div class="table-wrap"><table><thead><tr><th>Week</th><th>Wins</th><th>Losses</th><th>Pushes</th><th>Win rate</th><th>Margin MAE</th></tr></thead><tbody id="weeklyVegasBody"></tbody></table></div><div class="table-wrap"><table><thead><tr><th>Kickoff (ET)</th><th>Matchup</th><th>Favorite</th><th>Model spread</th><th>Vegas line*</th><th>Model edge</th><th>Win confidence</th><th>Cover pick</th><th>Cover confidence</th></tr></thead><tbody id="linesBody"></tbody></table></div></section>
   <section id="matrix" class="panel">
-    <div class="section-head"><div><h2>Results Heatmap</h2><p>FBS-vs-FBS results only. Each row is the team's perspective; green is a win, red is a loss, and the number is point differential with week in parentheses.</p><div class="page-stamp" data-update-stamp></div></div><input id="matrixSearch" class="search" placeholder="Filter team rows…" aria-label="Filter heatmap rows"></div>
+    <div class="section-head"><div><h2>Results Heatmap</h2><p>FBS-vs-FBS results, including championship weekend and completed postseason games. Each row is the team's perspective; green is a win, red is a loss, and the number is point differential with week in parentheses.</p><div class="page-stamp" data-update-stamp></div></div><input id="matrixSearch" class="search" placeholder="Filter team rows…" aria-label="Filter heatmap rows"></div>
     <div class="matrix-wrap"><table id="matrixTable"></table></div>
   </section>
 
   <section id="matrixImage" class="panel">
-    <div class="section-head"><div><h2>Heatmap Image</h2><p>A full-resolution results image, sorted by current model rank. Filter a conference or team, tap a cell for the score, and download a PNG.</p><div class="page-stamp" data-update-stamp></div></div></div>
+    <div class="section-head"><div><h2>Heatmap Image</h2><p>A full-resolution results image, sorted by current model rank and updated as postseason results come in. Filter a conference or team, tap a cell for the score, and download a PNG.</p><div class="page-stamp" data-update-stamp></div></div></div>
     <div class="zoom-toolbar"><select id="heatConference" aria-label="Heatmap conference"><option value="">All conferences</option></select><input id="heatFocus" class="search" placeholder="Team and its opponents…" aria-label="Focus heatmap on a team"><button id="heatDownload">Download PNG</button><button id="heatZoomOut" aria-label="Zoom out">−</button><button id="heatZoomReset">Reset</button><button id="heatZoomIn" aria-label="Zoom in">+</button></div>
     <p id="heatCellDetail" class="map-status" aria-live="polite">Teal + = win • orange − = loss • dark = no game • gray = same team. Intensity shows margin.</p><div id="heatImageViewport" class="image-viewport"><div id="heatImageSurface"><canvas id="heatmapCanvas"></canvas></div></div>
   </section>
 
   <section id="ownership" class="panel">
-    <div class="section-head"><div><h2>CFP Ownership Map</h2><p>Every FBS program starts with territory. Counties are assigned to the nearest in-state FBS program; states without an FBS team use the nearest FBS program overall. Counties containing multiple FBS programs begin split. FBS-vs-FBS games determine territory transfers.</p><div class="page-stamp" data-update-stamp></div></div></div>
+    <div class="section-head"><div><h2>CFP Ownership Map</h2><p>Every FBS program starts with territory. Counties are assigned to the nearest in-state FBS program; states without an FBS team use the nearest FBS program overall. Counties containing multiple FBS programs begin split. Championship and postseason FBS results continue to determine territory transfers.</p><div class="page-stamp" data-update-stamp></div></div></div>
     <div class="map-toolbar"><input id="ownerSearch" class="search" placeholder="Find an owner/team…" aria-label="Find an owner"><button id="mapReset">Reset map</button></div>
     <div id="ownershipStatus" class="map-status">Loading ownership map…</div>
     <div id="ownershipMap" class="ownership-map"></div>
@@ -111,7 +111,7 @@
   </section>
 
   <section id="strength" class="panel">
-    <div class="section-head"><div><div class="eyebrow">THEQUARTERBACKK MODEL</div><h2>Conference Strength Ladder</h2><p>Every FBS team placed by the model's Final Rating. Higher is better. Each horizontal bar is the conference's arithmetic mean; columns run from highest average to lowest. Independents are grouped separately.</p><div class="page-stamp" data-update-stamp></div></div><span id="ladderWeek" class="ladder-week"></span></div>
+    <div class="section-head"><div><div class="eyebrow">THEQUARTERBACKK MODEL</div><h2>Conference Strength Ladder</h2><p>Conference strength through the latest completed games, using every FBS team’s Final Rating. Higher is better. Each horizontal bar is the conference's arithmetic mean; columns run from highest average to lowest. Independents are grouped separately.</p><div class="page-stamp" data-update-stamp></div></div><span id="ladderWeek" class="ladder-week"></span></div>
     <p class="map-status">Ratings combine schedule-adjusted résumé, robust scoring performance, and frozen game-time loss penalties. Swipe horizontally to see all conferences. Tap a team for its rating and record.</p>
     <div class="zoom-toolbar"><button id="ladderViewChart" aria-pressed="true">Explore chart</button><button id="ladderViewImage" aria-pressed="false">Image · all conferences</button><button id="ladderImageDownload" disabled>Download PNG</button><a id="ladderImageOpen" target="_blank" rel="noopener" hidden>Open full image ↗</a></div><div id="ladderImageView" hidden><p id="ladderImageStatus" class="map-status" aria-live="polite"></p><img id="ladderImage" alt="Conference strength ladder with all FBS teams and conference average ratings"></div><div id="ladderChart" class="ladder-scroll" tabindex="0" role="region" aria-label="Conference strength chart, scroll horizontally"></div>
     <div id="ladderDetail" class="ownership-detail" aria-live="polite">Select a team logo to see its model rating.</div>
@@ -121,11 +121,11 @@
   </section>
 
   <section id="forecast" class="panel">
-    <div class="section-head"><div><h2>Season &amp; CFP Predictions</h2><p>Select any FBS team for projected results and scores in every remaining scheduled game. Follow the projected playoff field each week and every round through the national title.</p><div class="page-stamp" data-update-stamp></div></div></div>
+    <div class="section-head"><div><h2>Season &amp; CFP Predictions</h2><p>See conference championship finals, the official 12-team field, and the model’s projections through the national title.</p><div class="page-stamp" data-update-stamp></div></div></div>
     <label for="forecastTeam">Choose a team</label> <select id="forecastTeam" aria-label="Choose a team for season predictions"></select>
     <h3 id="forecastTeamSummary" aria-live="polite"></h3>
     <div class="table-wrap"><table><thead><tr><th>Week</th><th>Date (ET)</th><th>Opponent / venue</th><th>Projected result</th><th>Winner confidence</th></tr></thead><tbody id="forecastGames"></tbody></table></div><div id="forecastTeamPath"></div>
-    <details class="forecast-method"><summary>Forecast method and assumptions</summary><p>Winning margins use the same current validated forecasting engine as Weekly Model Lines, including its home-field estimate. Score totals average the teams’ current scoring environments, shrunk with four games of season-average scoring. Integer scores break exact ties by one point. Score totals have not been separately backtested.</p><p>Power ratings stay fixed within this scenario; hypothetical scores replay the existing résumé model after each remaining week. Actual final scores replace projections on each automated refresh. Projected results never affect the published real-world rankings or archived pregame accuracy.</p><p>The 2026 field includes ACC, Big Ten, Big 12 and SEC projected champions, the highest model-ranked team from the other six conferences, and seven at-large teams. Notre Dame is protected if in the model top 12. Model rankings substitute for the committee. Future bowl games outside the CFP are not projected because pairings are unknown.</p><p><a href="https://collegefootballplayoff.com/news/2026/8/6/sc-aug-2627" target="_blank" rel="noopener">Official 2026 CFP selection format</a></p></details>
+    <details class="forecast-method"><summary>Forecast method and assumptions</summary><p>Winning margins use the same current validated forecasting engine as Weekly Model Lines, including its home-field estimate. Score totals average the teams’ current scoring environments, shrunk with four games of season-average scoring. Integer scores break exact ties by one point. Score totals have not been separately backtested.</p><p>The bracket starts with the official Selection Day seeds. Power ratings stay fixed within each projection, and completed games replace projections on refresh. Rankings and archived accuracy use actual results.</p><p>Team forecasts include confirmed FBS matchups as they appear in the schedule feed. Later playoff matchups use projected winners until those games are decided.</p><p><a href="https://collegefootballplayoff.com/news/2026/8/6/sc-aug-2627" target="_blank" rel="noopener">Official 2026 CFP selection format</a></p></details>
     <div id="forecastContent" aria-live="polite">Loading full-season projections…</div>
   </section>
 
@@ -138,17 +138,17 @@
     <div class="formula-block">Final Rating = 1000 × Colley résumé + win quality adjustment + 10 × robust scoring power − frozen loss penalties</div><p>These blend and penalty weights are explicit policy choices, not fitted probabilities. The entire season is replayed under this version. Historical ranks can differ from earlier model versions. There is no team-specific adjustment.</p>
     <h3>5. Prediction validation</h3><p>Forecasts are separate from résumé rankings. A fixed grid of shrinkage and margin limits is tested sequentially: each week trains on earlier weeks only, and settings are chosen using only earlier validation results. A candidate replaces the previous forecasting engine only after at least 100 held-out FBS matchups and at least 1% lower walk-forward mean absolute error, with a positive lower bound on an approximate paired 95% improvement interval. The last week’s outcomes cannot select its own settings. This is a retrospective backtest, distinct from predictions archived before kickoff.</p><div id="modelValidation" class="validation-card" aria-live="polite">Waiting for validation results.</div>
     <h3>6. Honest limits</h3><p>No model is free of assumptions. A one-season backtest does not establish national superiority, and forecast accuracy does not prove a résumé ranking is correct. Sparse schedules, disconnected groups and noisy final scores create uncertainty. The source, weights, loss audits and validation figures are public.</p>
-    <h3>7. Live results and ownership</h3><p>Rankings refresh after final scores. The conference ladder averages published team ratings. The results heatmap shows actual FBS matchups. On the ownership map, the winner takes the losing team’s existing territory. API credentials never enter public files.</p>
+    <h3>7. Live results and ownership</h3><p>Rankings refresh after final scores, including bowls and playoff games. CFP Comparison preserves the model and committee rankings through December 5. The conference ladder averages published team ratings. The results heatmap shows actual FBS matchups. On the ownership map, the winner takes the losing team’s existing territory. API credentials never enter public files.</p>
   </section>
 </main>
 
 <footer><div class="wrap">Dynamic CFB Rankings • 2026 season • Automated final-score updates</div></footer>
 <script src="ladder.js?v=8.1"></script>
 <script src="heatmap_image.js?v=8.1"></script>
-<script src="forecast.js?v=1"></script>
-<script src="cfp_comparison.js?v=1"></script>
-<script src="app.js?v=8.3"></script>
-<script src="pick_results.js?v=2"></script>
+<script src="forecast.js?v=20261206"></script>
+<script src="cfp_comparison.js?v=20261206"></script>
+<script src="app.js?v=20261206"></script>
+<script src="pick_results.js?v=20261206"></script>
 <script src="chart_exports.js?v=8.1"></script>
 </body>
 </html>
