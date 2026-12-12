@@ -20786,7 +20786,8 @@
     "week": 14
   },
   "401934111": {
-    "actualHomeMargin": null,
+    "absoluteError": 28.61,
+    "actualHomeMargin": 42,
     "awayTeam": "Mercer",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Montana State",
