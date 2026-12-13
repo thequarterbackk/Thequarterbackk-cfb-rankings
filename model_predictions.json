@@ -20910,7 +20910,8 @@
     "week": 15
   },
   "401934113": {
-    "actualHomeMargin": null,
+    "absoluteError": 15.13,
+    "actualHomeMargin": -7,
     "awayTeam": "South Dakota",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Tarleton State",
