@@ -21954,7 +21954,8 @@
     "week": 14
   },
   "401938638": {
-    "actualHomeMargin": null,
+    "absoluteError": 31.57,
+    "actualHomeMargin": 34,
     "awayTeam": "Linfield",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Wheaton (IL)",
@@ -21965,7 +21966,8 @@
     "week": 15
   },
   "401938639": {
-    "actualHomeMargin": null,
+    "absoluteError": 25.31,
+    "actualHomeMargin": 28,
     "awayTeam": "Wisconsin Platteville",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Baldwin Wallace",
@@ -21976,7 +21978,8 @@
     "week": 15
   },
   "401938640": {
-    "actualHomeMargin": null,
+    "absoluteError": 14.89,
+    "actualHomeMargin": 17,
     "awayTeam": "Saint John's (MN)",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Wisconsin Whitewater",
@@ -21987,7 +21990,8 @@
     "week": 15
   },
   "401938641": {
-    "actualHomeMargin": null,
+    "absoluteError": 12.23,
+    "actualHomeMargin": 16,
     "awayTeam": "Endicott",
     "forecastEngine": "v7-baseline",
     "homeTeam": "SUNY Cortland",
@@ -21998,7 +22002,8 @@
     "week": 15
   },
   "401938677": {
-    "actualHomeMargin": null,
+    "absoluteError": 25.4,
+    "actualHomeMargin": -7,
     "awayTeam": "UNC Pembroke",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Slippery Rock",
@@ -22009,7 +22014,8 @@
     "week": 15
   },
   "401938678": {
-    "actualHomeMargin": null,
+    "absoluteError": 26.93,
+    "actualHomeMargin": 32,
     "awayTeam": "Harding",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Ferris State",
