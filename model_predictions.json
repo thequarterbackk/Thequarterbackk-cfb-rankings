@@ -9696,7 +9696,8 @@
     "week": 16
   },
   "401874403": {
-    "actualHomeMargin": null,
+    "absoluteError": 1.11,
+    "actualHomeMargin": 6,
     "awayTeam": "Kennesaw State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Tulsa",
@@ -9707,7 +9708,8 @@
     "week": 16
   },
   "401874404": {
-    "actualHomeMargin": null,
+    "absoluteError": 3.44,
+    "actualHomeMargin": 9,
     "awayTeam": "Buffalo",
     "forecastEngine": "v7-baseline",
     "homeTeam": "North Texas",
