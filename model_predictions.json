@@ -20625,7 +20625,8 @@
     "week": 9
   },
   "401932016": {
-    "actualHomeMargin": null,
+    "absoluteError": 28.85,
+    "actualHomeMargin": 31,
     "awayTeam": "South Alabama",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Fresno State",
