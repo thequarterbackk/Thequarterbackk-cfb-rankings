@@ -9720,7 +9720,8 @@
     "week": 16
   },
   "401874405": {
-    "actualHomeMargin": null,
+    "absoluteError": 30.95,
+    "actualHomeMargin": -25,
     "awayTeam": "UConn",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Florida Atlantic",
