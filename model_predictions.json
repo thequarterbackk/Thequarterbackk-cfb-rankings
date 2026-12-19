@@ -9652,7 +9652,8 @@
     "week": 14
   },
   "401874295": {
-    "actualHomeMargin": null,
+    "absoluteError": 5.7,
+    "actualHomeMargin": 10,
     "awayTeam": "Indiana",
     "forecastEngine": "v7-baseline",
     "homeTeam": "BYU",
