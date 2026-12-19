@@ -9664,7 +9664,8 @@
     "week": 16
   },
   "401874296": {
-    "actualHomeMargin": null,
+    "absoluteError": 7.41,
+    "actualHomeMargin": -1,
     "awayTeam": "Iowa",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Tennessee",
