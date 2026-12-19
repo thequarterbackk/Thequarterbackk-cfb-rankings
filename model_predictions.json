@@ -9732,7 +9732,8 @@
     "week": 16
   },
   "401874406": {
-    "actualHomeMargin": null,
+    "absoluteError": 5.08,
+    "actualHomeMargin": 10,
     "awayTeam": "Cincinnati",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Alabama",
