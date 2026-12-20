@@ -9688,7 +9688,8 @@
     "week": 16
   },
   "401874298": {
-    "actualHomeMargin": null,
+    "absoluteError": 6.08,
+    "actualHomeMargin": 2,
     "awayTeam": "Texas Tech",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Miami (FL)",
