@@ -9748,7 +9748,8 @@
     "week": 16
   },
   "401874407": {
-    "actualHomeMargin": null,
+    "absoluteError": 35.25,
+    "actualHomeMargin": -35,
     "awayTeam": "Appalachian State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Middle Tennessee",
