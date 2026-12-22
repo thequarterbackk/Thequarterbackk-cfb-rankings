@@ -9760,7 +9760,8 @@
     "week": 17
   },
   "401874408": {
-    "actualHomeMargin": null,
+    "absoluteError": 42.99,
+    "actualHomeMargin": 48,
     "awayTeam": "Western Michigan",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Texas State",
