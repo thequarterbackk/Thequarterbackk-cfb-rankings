@@ -9784,7 +9784,8 @@
     "week": 17
   },
   "401874410": {
-    "actualHomeMargin": null,
+    "absoluteError": 0.96,
+    "actualHomeMargin": 8,
     "awayTeam": "Toledo",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Georgia Southern",
@@ -9795,7 +9796,8 @@
     "week": 17
   },
   "401874411": {
-    "actualHomeMargin": null,
+    "absoluteError": 14.34,
+    "actualHomeMargin": 18,
     "awayTeam": "Arizona State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Washington",
