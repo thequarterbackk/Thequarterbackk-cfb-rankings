@@ -9772,7 +9772,8 @@
     "week": 17
   },
   "401874409": {
-    "actualHomeMargin": null,
+    "absoluteError": 17.12,
+    "actualHomeMargin": 19,
     "awayTeam": "Delaware",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Miami (OH)",
