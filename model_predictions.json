@@ -9844,7 +9844,8 @@
     "week": 17
   },
   "401874415": {
-    "actualHomeMargin": null,
+    "absoluteError": 4.77,
+    "actualHomeMargin": -8,
     "awayTeam": "Wyoming",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Tulane",
