@@ -9808,7 +9808,8 @@
     "week": 17
   },
   "401874412": {
-    "actualHomeMargin": null,
+    "absoluteError": 6.76,
+    "actualHomeMargin": -6,
     "awayTeam": "Louisiana",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Jacksonville State",
@@ -9819,7 +9820,8 @@
     "week": 17
   },
   "401874413": {
-    "actualHomeMargin": null,
+    "absoluteError": 23.11,
+    "actualHomeMargin": 24,
     "awayTeam": "UTSA",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Air Force",
