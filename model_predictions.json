@@ -9832,7 +9832,8 @@
     "week": 17
   },
   "401874414": {
-    "actualHomeMargin": null,
+    "absoluteError": 13.89,
+    "actualHomeMargin": 14,
     "awayTeam": "Liberty",
     "forecastEngine": "v7-baseline",
     "homeTeam": "New Mexico",
@@ -20769,7 +20770,8 @@
     "week": 9
   },
   "401915245": {
-    "actualHomeMargin": null,
+    "absoluteError": 25.08,
+    "actualHomeMargin": -15,
     "awayTeam": "Stanford",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Oregon State",
