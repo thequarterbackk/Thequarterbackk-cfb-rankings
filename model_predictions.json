@@ -9856,7 +9856,8 @@
     "week": 17
   },
   "401874416": {
-    "actualHomeMargin": null,
+    "absoluteError": 19.42,
+    "actualHomeMargin": 22,
     "awayTeam": "San Diego State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "UNLV",
