@@ -9970,7 +9970,8 @@
     "week": 17
   },
   "401874420": {
-    "actualHomeMargin": null,
+    "absoluteError": 20.05,
+    "actualHomeMargin": -17,
     "awayTeam": "Marshall",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Central Michigan",
@@ -9981,7 +9982,8 @@
     "week": 17
   },
   "401874422": {
-    "actualHomeMargin": null,
+    "absoluteError": 17.32,
+    "actualHomeMargin": 21,
     "awayTeam": "Minnesota",
     "forecastEngine": "v7-baseline",
     "homeTeam": "UCF",
