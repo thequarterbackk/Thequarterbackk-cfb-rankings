@@ -9994,7 +9994,8 @@
     "week": 17
   },
   "401874423": {
-    "actualHomeMargin": null,
+    "absoluteError": 11.51,
+    "actualHomeMargin": -16,
     "awayTeam": "Army",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Virginia Tech",
@@ -20976,7 +20977,8 @@
     "week": 17
   },
   "401915453": {
-    "actualHomeMargin": null,
+    "absoluteError": 7.29,
+    "actualHomeMargin": 10,
     "awayTeam": "Duke",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Arizona",
