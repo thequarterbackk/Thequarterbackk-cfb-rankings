@@ -10042,7 +10042,8 @@
     "week": 18
   },
   "401874427": {
-    "actualHomeMargin": null,
+    "absoluteError": 47.18,
+    "actualHomeMargin": 44,
     "awayTeam": "Louisville",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Auburn",
