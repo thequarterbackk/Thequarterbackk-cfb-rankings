@@ -9710,11 +9710,11 @@
   "401874299": {
     "awayTeam": "Miami (FL)",
     "gameId": "401874299",
-    "homeSpread": 1.0,
+    "homeSpread": -1.0,
     "homeTeam": "Utah",
     "kickoff": "2026-12-31T00:30:00.000Z",
     "modelHomeMargin": 0.166,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -9725,7 +9725,7 @@
     "homeTeam": "Notre Dame",
     "kickoff": "2027-01-01T17:00:00.000Z",
     "modelHomeMargin": 4.642,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "DraftKings",
     "week": 18
   },
@@ -9736,7 +9736,7 @@
     "homeTeam": "Wake Forest",
     "kickoff": "2027-01-02T01:00:00.000Z",
     "modelHomeMargin": 4.359,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "DraftKings",
     "week": 18
   },
@@ -9747,7 +9747,7 @@
     "homeTeam": "Georgia",
     "kickoff": "2027-01-01T21:00:00.000Z",
     "modelHomeMargin": 10.766,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "DraftKings",
     "week": 18
   },
@@ -9758,18 +9758,18 @@
     "homeTeam": "LSU",
     "kickoff": "2027-01-03T00:30:00.000Z",
     "modelHomeMargin": 9.755,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
   "401874396": {
     "awayTeam": "SMU",
     "gameId": "401874396",
-    "homeSpread": -7.5,
+    "homeSpread": -8.0,
     "homeTeam": "UCLA",
     "kickoff": "2026-12-31T19:00:00.000Z",
     "modelHomeMargin": 3.232,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10063,22 +10063,22 @@
   "401874428": {
     "awayTeam": "Penn State",
     "gameId": "401874428",
-    "homeSpread": -2.0,
+    "homeSpread": -2.5,
     "homeTeam": "Kentucky",
     "kickoff": "2026-12-30T20:00:00.000Z",
     "modelHomeMargin": -0.351,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
   "401874429": {
     "awayTeam": "Florida",
     "gameId": "401874429",
-    "homeSpread": 2.5,
+    "homeSpread": 2.0,
     "homeTeam": "Nebraska",
     "kickoff": "2026-12-31T17:00:00.000Z",
     "modelHomeMargin": 1.249,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10089,7 +10089,7 @@
     "homeTeam": "Ole Miss",
     "kickoff": "2026-12-31T20:45:00.000Z",
     "modelHomeMargin": 1.155,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10100,7 +10100,7 @@
     "homeTeam": "Missouri",
     "kickoff": "2027-01-01T00:30:00.000Z",
     "modelHomeMargin": -1.375,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10111,7 +10111,7 @@
     "homeTeam": "Wisconsin",
     "kickoff": "2027-01-02T17:00:00.000Z",
     "modelHomeMargin": 1.978,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10122,7 +10122,7 @@
     "homeTeam": "Louisiana Tech",
     "kickoff": "2027-01-02T20:30:00.000Z",
     "modelHomeMargin": 0.872,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10169,7 +10169,7 @@
     "homeTeam": "North Dakota State",
     "kickoff": "2027-01-02T21:30:00.000Z",
     "modelHomeMargin": 7.72,
-    "observedAt": "2026-12-30T09:31:06.275106+00:00",
+    "observedAt": "2026-12-30T17:45:44.884163+00:00",
     "provider": "Bovada",
     "week": 18
   },
