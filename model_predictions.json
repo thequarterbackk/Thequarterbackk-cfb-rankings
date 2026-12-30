@@ -10018,7 +10018,8 @@
     "week": 18
   },
   "401874425": {
-    "actualHomeMargin": null,
+    "absoluteError": 16.73,
+    "actualHomeMargin": -23,
     "awayTeam": "Oklahoma State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Clemson",
@@ -10029,7 +10030,8 @@
     "week": 18
   },
   "401874426": {
-    "actualHomeMargin": null,
+    "absoluteError": 20.01,
+    "actualHomeMargin": 22,
     "awayTeam": "Houston",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Oregon",
