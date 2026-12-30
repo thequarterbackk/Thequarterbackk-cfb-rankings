@@ -10006,7 +10006,8 @@
     "week": 18
   },
   "401874424": {
-    "actualHomeMargin": null,
+    "absoluteError": 1.21,
+    "actualHomeMargin": 8,
     "awayTeam": "East Carolina",
     "forecastEngine": "v7-baseline",
     "homeTeam": "South Carolina",
