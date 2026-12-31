@@ -9700,7 +9700,8 @@
     "week": 16
   },
   "401874299": {
-    "actualHomeMargin": null,
+    "absoluteError": 16.83,
+    "actualHomeMargin": 17,
     "awayTeam": "Miami (FL)",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Utah",
@@ -10054,7 +10055,8 @@
     "week": 18
   },
   "401874428": {
-    "actualHomeMargin": null,
+    "absoluteError": 6.65,
+    "actualHomeMargin": -7,
     "awayTeam": "Penn State",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Kentucky",
