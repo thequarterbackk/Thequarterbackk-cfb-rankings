@@ -10067,7 +10067,8 @@
     "week": 18
   },
   "401874429": {
-    "actualHomeMargin": null,
+    "absoluteError": 2.75,
+    "actualHomeMargin": 4,
     "awayTeam": "Florida",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Nebraska",

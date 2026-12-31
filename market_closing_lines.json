@@ -9726,7 +9726,7 @@
     "homeTeam": "Notre Dame",
     "kickoff": "2027-01-01T17:00:00.000Z",
     "modelHomeMargin": 4.642,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "DraftKings",
     "week": 18
   },
@@ -9737,7 +9737,7 @@
     "homeTeam": "Wake Forest",
     "kickoff": "2027-01-02T01:00:00.000Z",
     "modelHomeMargin": 4.359,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "DraftKings",
     "week": 18
   },
@@ -9748,7 +9748,7 @@
     "homeTeam": "Georgia",
     "kickoff": "2027-01-01T21:00:00.000Z",
     "modelHomeMargin": 10.766,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "DraftKings",
     "week": 18
   },
@@ -9759,7 +9759,7 @@
     "homeTeam": "LSU",
     "kickoff": "2027-01-03T00:30:00.000Z",
     "modelHomeMargin": 9.755,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10075,6 +10075,7 @@
     "week": 18
   },
   "401874429": {
+    "actualHomeMargin": 4,
     "awayTeam": "Florida",
     "gameId": "401874429",
     "homeSpread": 1.5,
@@ -10099,22 +10100,22 @@
   "401874431": {
     "awayTeam": "Baylor",
     "gameId": "401874431",
-    "homeSpread": -2.5,
+    "homeSpread": -3.5,
     "homeTeam": "Missouri",
     "kickoff": "2027-01-01T00:30:00.000Z",
     "modelHomeMargin": -1.375,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "Bovada",
     "week": 18
   },
   "401874432": {
     "awayTeam": "Oklahoma",
     "gameId": "401874432",
-    "homeSpread": 2.5,
+    "homeSpread": 2.0,
     "homeTeam": "Wisconsin",
     "kickoff": "2027-01-02T17:00:00.000Z",
     "modelHomeMargin": 1.978,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10125,7 +10126,7 @@
     "homeTeam": "Louisiana Tech",
     "kickoff": "2027-01-02T20:30:00.000Z",
     "modelHomeMargin": 0.872,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "Bovada",
     "week": 18
   },
@@ -10172,7 +10173,7 @@
     "homeTeam": "North Dakota State",
     "kickoff": "2027-01-02T21:30:00.000Z",
     "modelHomeMargin": 7.72,
-    "observedAt": "2026-12-31T15:27:15.786001+00:00",
+    "observedAt": "2026-12-31T21:56:31.300557+00:00",
     "provider": "Bovada",
     "week": 18
   },
