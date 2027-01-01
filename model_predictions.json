@@ -9756,7 +9756,8 @@
     "week": 18
   },
   "401874396": {
-    "actualHomeMargin": null,
+    "absoluteError": 26.77,
+    "actualHomeMargin": 30,
     "awayTeam": "SMU",
     "forecastEngine": "v7-baseline",
     "homeTeam": "UCLA",
@@ -10079,7 +10080,8 @@
     "week": 18
   },
   "401874430": {
-    "actualHomeMargin": null,
+    "absoluteError": 9.85,
+    "actualHomeMargin": 11,
     "awayTeam": "USC",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Ole Miss",
