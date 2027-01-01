@@ -10092,7 +10092,8 @@
     "week": 18
   },
   "401874431": {
-    "actualHomeMargin": null,
+    "absoluteError": 4.38,
+    "actualHomeMargin": 3,
     "awayTeam": "Baylor",
     "forecastEngine": "v7-baseline",
     "homeTeam": "Missouri",
